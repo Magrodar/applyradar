@@ -15,11 +15,11 @@ OUT = os.path.join(HERE, "results")
 os.makedirs(OUT, exist_ok=True)
 HEADERS = {"Accept": "application/json", "Content-Type": "application/json",
            "User-Agent": "ApplyRadar/0.2 (personal weekly job check)"}
-PAUSE = 4.0            # seconds between requests (plus a little random jitter)
-COMPANY_PAUSE = 10.0   # extra rest between two companies
-BACKOFF = [30, 60, 120]  # waits after a 429 before each retry
+PAUSE = 8.0            # seconds between requests (plus a little random jitter)
+COMPANY_PAUSE = 30.0   # extra rest between two companies
+BACKOFF = [90]          # one long wait after a 429, then give up on that company (the block is usually per IP, so more retries only burn time)
 ERRORS = []
-RUN_BUDGET = 50 * 60   # stop starting new companies after 50 min so results are always saved
+RUN_BUDGET = 70 * 60   # stop starting new companies after 70 min so results are always saved (job timeout is 90)
 STOP_AFTER_BLOCKS = 3  # if 3 companies on the same system in a row give up on 429, skip that system this run
 RATE_LIMITED = set()   # companies that gave up on 429 in this run
 
@@ -33,13 +33,13 @@ def nap(base=PAUSE):
 
 
 def post_with_backoff(do_post):
-    """Run do_post(); on 429 wait (Retry-After if given, else 30/60/120 s) and retry up to 3 times."""
+    """Run do_post(); on 429 wait once (Retry-After if given, else 90 s) and retry once."""
     for wait in BACKOFF + [None]:
         r = do_post()
         if r.status_code != 429:
             return r
         if wait is None:
-            raise RateLimited("429 Too Many Requests after 3 retries")
+            raise RateLimited("429 Too Many Requests after a retry")
         ra = r.headers.get("Retry-After", "")
         delay = int(ra) if ra.isdigit() else wait
         print(f"  429 received, waiting {delay}s", flush=True)
@@ -94,13 +94,13 @@ def fetch(c, word):
 
 def workday_jobs(c):
     """Normalized jobs from a Workday site, searched by each location word."""
-    for word in CFG["search_words"]:
+    for word in CFG.get("workday_search_words", CFG["search_words"]):
         try:
             posts = fetch(c, word)
         except RateLimited:
             # Workday keeps refusing: stop hammering this company, move to the next one
             RATE_LIMITED.add(c["name"])
-            ERRORS.append(f"{c['name']} / {word}: 429 Too Many Requests (gave up after 3 retries, skipped the rest of this company)")
+            ERRORS.append(f"{c['name']} / {word}: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)")
             return
         except requests.HTTPError as e:
             code = e.response.status_code if e.response is not None else 0
@@ -166,7 +166,7 @@ def successfactors_jobs(c):
                 "q": "", "sortColumn": "referencedate", "sortDirection": "desc", "startrow": start})
         except RateLimited:
             RATE_LIMITED.add(c["name"])
-            ERRORS.append(f"{c['name']}: 429 Too Many Requests (gave up after 3 retries)")
+            ERRORS.append(f"{c['name']}: 429 Too Many Requests (gave up after a 90 s wait)")
             return
         r.raise_for_status()
         rows = re.findall(r'<tr[^>]*class="[^"]*data-row[^"]*"[^>]*>(.*?)</tr>', r.text, re.S)
@@ -208,7 +208,7 @@ def linkedin_jobs(c):
                     "keywords": c.get("query", c["name"]), "location": loc, "start": start})
             except RateLimited:
                 RATE_LIMITED.add(c["name"])
-                ERRORS.append(f"{c['name']} / LinkedIn {loc}: 429 Too Many Requests (gave up after 3 retries, "
+                ERRORS.append(f"{c['name']} / LinkedIn {loc}: 429 Too Many Requests (gave up after a 90 s wait, "
                               "skipped the rest of this company)")
                 return
             if r.status_code in (400, 404):
@@ -324,7 +324,9 @@ def main():
     jobs, errors = {}, ERRORS
     skip = [x.lower() for x in CFG.get("excluded_companies", [])]
     started, streak, blocked = time.time(), {}, {}
-    for c in CFG["companies"]:
+    # Workday sites last: they are the ones that answer 429 to GitHub's servers, so every other source finishes first
+    companies = sorted(CFG["companies"], key=lambda c: c.get("ats", "workday") == "workday")
+    for c in companies:
         if c["name"].lower() in skip:
             continue
         ats = c.get("ats", "workday")
