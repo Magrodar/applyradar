@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-24T21:34:18.281906Z",
+ "scanned_at": "2026-12-24T22:30:54.610167Z",
  "jobs": [
   {
    "id": "grifols-egypt-for-pl-L9Y5X474",
@@ -10,6 +10,23 @@
    "region": "Egypt",
    "posted": "",
    "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L9Y5X474",
+   "source": "manatal",
+   "fit": 80,
+   "track": "qc",
+   "age_days": null,
+   "loc": "cairo",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "grifols-egypt-for-pl-V67R7V88",
+   "key": "grifols-egypt-for-pl-V67R7V88",
+   "company": "Grifols Egypt",
+   "title": "Lab Quality Assurance Manager - New Capital",
+   "location": "New Capital City, Cairo Governorate Desert, Egypt",
+   "region": "Egypt",
+   "posted": "",
+   "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/V67R7V88",
    "source": "manatal",
    "fit": 80,
    "track": "qc",
@@ -67,7 +84,7 @@
    "age_days": 1,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "li-4493841497",
@@ -152,7 +169,7 @@
    "age_days": 1,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "eva-pharma-F8850E77C1",
@@ -203,6 +220,42 @@
    "age_days": 15,
    "loc": "gulf",
    "tags": [],
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 15
+  },
+  {
+   "id": "grifols-egypt-for-pl-4RV94Y65",
+   "key": "grifols-egypt-for-pl-4RV94Y65",
+   "company": "Grifols Egypt",
+   "title": "Laboratory Quality Assurance Specialist",
+   "location": "6th of October City, Egypt",
+   "region": "Egypt",
+   "posted": "",
+   "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/4RV94Y65",
+   "source": "manatal",
+   "fit": 45,
+   "track": "qc",
+   "age_days": null,
+   "loc": "preferred",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "grifols-egypt-for-pl-L39599X8",
+   "key": "grifols-egypt-for-pl-L39599X8",
+   "company": "Grifols Egypt",
+   "title": "Lab Quality Assurance Specialist",
+   "location": "6th of October City, Giza Governorate, Egypt",
+   "region": "Egypt",
+   "posted": "",
+   "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L39599X8",
+   "source": "manatal",
+   "fit": 45,
+   "track": "qc",
+   "age_days": null,
+   "loc": "preferred",
+   "tags": [],
    "new": false
   },
   {
@@ -237,7 +290,7 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "eva-pharma-7138F758AD",
@@ -407,7 +460,7 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "eva-pharma-DB1425CB5C",
@@ -564,7 +617,7 @@
    "age_days": 0,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "li-4506171307",
@@ -581,7 +634,9 @@
    "age_days": 0,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 0
   },
   {
    "id": "li-4506304162",
@@ -598,7 +653,7 @@
    "age_days": 0,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "sf-julphar-733126022",
@@ -632,7 +687,7 @@
    "age_days": 0,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "sf-julphar-733671322",
@@ -751,7 +806,9 @@
    "age_days": 3,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 3
   },
   {
    "id": "li-4502719534",
@@ -768,7 +825,9 @@
    "age_days": 3,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 3
   },
   {
    "id": "li-4426228506",
@@ -870,7 +929,7 @@
    "age_days": 3,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "li-4503620221",
@@ -887,7 +946,7 @@
    "age_days": 4,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "li-4502826335",
@@ -921,7 +980,9 @@
    "age_days": 6,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 6
   },
   {
    "id": "li-4502082256",
@@ -938,7 +999,9 @@
    "age_days": 6,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 6
   },
   {
    "id": "sf-julphar-732949422",
@@ -1023,7 +1086,7 @@
    "age_days": 7,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "li-4500969954",
@@ -1057,7 +1120,7 @@
    "age_days": 7,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "li-4502128014",
@@ -1210,7 +1273,9 @@
    "age_days": 10,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 10
   },
   {
    "id": "li-4500966973",
@@ -1221,6 +1286,23 @@
    "region": "Gulf",
    "posted": "2026-12-14",
    "url": "https://www.linkedin.com/jobs/view/4500966973",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 10,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "li-4501993262",
+   "key": "li-4501993262",
+   "company": "Merck Group",
+   "title": "Head of Corporate Affairs, GMENAT",
+   "location": "Riyadh, Riyadh, Saudi Arabia",
+   "region": "Gulf",
+   "posted": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501993262",
    "source": "linkedin",
    "fit": 0,
    "track": null,
@@ -1244,7 +1326,9 @@
    "age_days": 11,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 11
   },
   {
    "id": "sf-julphar-732272022",
@@ -1261,7 +1345,9 @@
    "age_days": 11,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 11
   },
   {
    "id": "li-4499595860",
@@ -1312,7 +1398,9 @@
    "age_days": 12,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 12
   },
   {
    "id": "sf-julphar-733712022",
@@ -1329,7 +1417,9 @@
    "age_days": 13,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 13
   },
   {
    "id": "li-4492135826",
@@ -1363,7 +1453,9 @@
    "age_days": 14,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 14
   },
   {
    "id": "sf-julphar-733006722",
@@ -1380,7 +1472,9 @@
    "age_days": 14,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 14
   },
   {
    "id": "sf-julphar-733709022",
@@ -1397,7 +1491,9 @@
    "age_days": 14,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 14
   },
   {
    "id": "li-4498754780",
@@ -1465,7 +1561,9 @@
    "age_days": 15,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 15
   },
   {
    "id": "sf-julphar-733705722",
@@ -1482,7 +1580,9 @@
    "age_days": 15,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 15
   },
   {
    "id": "li-4496866520",
@@ -1516,7 +1616,9 @@
    "age_days": 16,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 16
   },
   {
    "id": "sf-julphar-733702422",
@@ -1533,7 +1635,9 @@
    "age_days": 16,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 16
   },
   {
    "id": "sf-julphar-733702522",
@@ -1550,7 +1654,9 @@
    "age_days": 16,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 16
   },
   {
    "id": "sf-julphar-733702622",
@@ -1567,7 +1673,9 @@
    "age_days": 16,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 16
   },
   {
    "id": "eva-pharma-20754694F1",
@@ -1635,7 +1743,9 @@
    "age_days": 17,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 17
   },
   {
    "id": "sf-julphar-733373222",
@@ -1652,7 +1762,9 @@
    "age_days": 18,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 18
   },
   {
    "id": "li-4482114947",
@@ -1686,7 +1798,9 @@
    "age_days": 19,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 19
   },
   {
    "id": "li-4496026342",
@@ -1754,7 +1868,9 @@
    "age_days": 21,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 21
   },
   {
    "id": "sf-julphar-733616422",
@@ -1769,6 +1885,25 @@
    "fit": 0,
    "track": null,
    "age_days": 22,
+   "loc": "gulf",
+   "tags": [],
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 22
+  },
+  {
+   "id": "li-4496253178",
+   "key": "li-4496253178",
+   "company": "Jamjoom Pharma",
+   "title": "Senior Product Manager - Ophthalmology",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4496253178",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 23,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1788,7 +1923,9 @@
    "age_days": 24,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 24
   },
   {
    "id": "li-4494620607",
@@ -1805,7 +1942,9 @@
    "age_days": 25,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 25
   },
   {
    "id": "li-4494274855",
@@ -1839,7 +1978,9 @@
    "age_days": 26,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 26
   },
   {
    "id": "sf-julphar-733053522",
@@ -1856,7 +1997,9 @@
    "age_days": 27,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 27
   },
   {
    "id": "eva-pharma-C270FA1F05",
@@ -1890,7 +2033,9 @@
    "age_days": 28,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 28
   },
   {
    "id": "sf-julphar-733679022",
@@ -1907,7 +2052,9 @@
    "age_days": 28,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 28
   },
   {
    "id": "li-4495029694",
@@ -1941,7 +2088,9 @@
    "age_days": 37,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 37
   },
   {
    "id": "eva-pharma-E173468904",
@@ -1975,7 +2124,9 @@
    "age_days": 38,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 38
   },
   {
    "id": "li-4490126573",
@@ -1992,7 +2143,9 @@
    "age_days": 38,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 38
   },
   {
    "id": "eva-pharma-D518FEAA66",
@@ -5197,57 +5350,6 @@
    "new": false
   },
   {
-   "id": "grifols-egypt-for-pl-4RV94Y65",
-   "key": "grifols-egypt-for-pl-4RV94Y65",
-   "company": "Grifols Egypt",
-   "title": "Laboratory Quality Assurance Specialist",
-   "location": "6th of October City, Egypt",
-   "region": "Egypt",
-   "posted": "",
-   "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/4RV94Y65",
-   "source": "manatal",
-   "fit": 0,
-   "track": null,
-   "age_days": null,
-   "loc": "preferred",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "grifols-egypt-for-pl-V67R7V88",
-   "key": "grifols-egypt-for-pl-V67R7V88",
-   "company": "Grifols Egypt",
-   "title": "Lab Quality Assurance Manager - New Capital",
-   "location": "New Capital City, Cairo Governorate Desert, Egypt",
-   "region": "Egypt",
-   "posted": "",
-   "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/V67R7V88",
-   "source": "manatal",
-   "fit": 0,
-   "track": null,
-   "age_days": null,
-   "loc": "cairo",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "grifols-egypt-for-pl-L39599X8",
-   "key": "grifols-egypt-for-pl-L39599X8",
-   "company": "Grifols Egypt",
-   "title": "Lab Quality Assurance Specialist",
-   "location": "6th of October City, Giza Governorate, Egypt",
-   "region": "Egypt",
-   "posted": "",
-   "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L39599X8",
-   "source": "manatal",
-   "fit": 0,
-   "track": null,
-   "age_days": null,
-   "loc": "preferred",
-   "tags": [],
-   "new": false
-  },
-  {
    "id": "grifols-egypt-for-pl-L889YYRV",
    "key": "grifols-egypt-for-pl-L889YYRV",
    "company": "Grifols Egypt",
@@ -6452,7 +6554,7 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "grifols-egypt-for-pl-8X7WY483",
@@ -6758,7 +6860,7 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "grifols-egypt-for-pl-X995746Y",
@@ -6775,7 +6877,7 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "grifols-egypt-for-pl-8XRR3R5V",
@@ -6792,7 +6894,7 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "grifols-egypt-for-pl-8X9X4VXR",
@@ -6809,7 +6911,7 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "grifols-egypt-for-pl-4R77VR57",
@@ -6826,7 +6928,7 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "grifols-egypt-for-pl-3W77RWX8",
@@ -6843,7 +6945,7 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "grifols-egypt-for-pl-W39957X6",
@@ -6860,16 +6962,14 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": true
+   "new": false
   }
  ],
  "errors": [
-  "Tabuk Pharmaceuticals / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Gulf Inject / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Qatar Pharma / LinkedIn Qatar: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Novo Nordisk / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Merck Group / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Jamjoom Pharma / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Julphar (successfactors): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+  "Hikma / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Sudair Pharma / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Boehringer Ingelheim / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
   "GSK / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
   "Novartis / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
   "Pfizer / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
@@ -6882,7 +6982,7 @@
   "Julphar": "2026-12-24",
   "Hikma": "2026-12-24",
   "Avalon Pharma": "2026-12-24",
-  "Jamjoom Pharma": "2026-12-23",
+  "Jamjoom Pharma": "2026-12-24",
   "Sudair Pharma": "2026-12-24",
   "Life Pharma": "2026-12-24",
   "Globalpharma": "2026-12-24",
@@ -6906,32 +7006,35 @@
   "Beiersdorf": "2026-12-24",
   "Kuwait Saudi Pharmaceutical Industries": "2026-12-24",
   "Pharmax Pharmaceuticals": "2026-12-24",
-  "L'Oréal": "2026-12-24"
+  "L'Oréal": "2026-12-24",
+  "Gulf Inject": "2026-12-24",
+  "Novo Nordisk": "2026-12-24",
+  "Qatar Pharma": "2026-12-24",
+  "Merck Group": "2026-12-24",
+  "Tabuk Pharmaceuticals": "2026-12-24"
  },
  "unread": [
   "Abbott",
   "AstraZeneca",
   "Bayer",
+  "Boehringer Ingelheim",
   "Bristol Myers Squibb",
   "Eli Lilly",
   "GSK",
-  "Gulf Inject",
   "Haleon",
-  "Jamjoom Pharma",
+  "Hikma",
   "Johnson & Johnson",
+  "Julphar",
   "Kenvue",
   "MSD",
-  "Merck Group",
   "Novartis",
-  "Novo Nordisk",
   "Organon",
   "P&G",
   "Pfizer",
-  "Qatar Pharma",
   "Roche",
   "Sandoz",
   "Sanofi",
-  "Tabuk Pharmaceuticals",
+  "Sudair Pharma",
   "Takeda",
   "Unilever",
   "Viatris"

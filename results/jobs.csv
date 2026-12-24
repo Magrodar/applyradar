@@ -1,18 +1,21 @@
 ﻿fit,age_days,track,new,company,title,location,region,loc,posted,url
 80,,qc,False,Grifols Egypt,GMP Engineering Manager,"New Cairo City, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L9Y5X474
+80,,qc,False,Grifols Egypt,Lab Quality Assurance Manager - New Capital,"New Capital City, Cairo Governorate Desert, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/V67R7V88
 80,,qc,False,Grifols Egypt,Quality Associate Manager - Helwan,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/X973V86Y
 80,,qc,False,Grifols Egypt,Quality Control Manager,"New Capital City, Cairo Governorate Desert, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/7X756VV5
-70,1,planning,True,Tamer Group,Supply Chain Senior Manager,"Jeddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-23,https://www.linkedin.com/jobs/view/4505903976
+70,1,planning,False,Tamer Group,Supply Chain Senior Manager,"Jeddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-23,https://www.linkedin.com/jobs/view/4505903976
 70,6,planning,False,SPIMACO,"Raw Materials Procurement, Senior Supervisor","Riyadh, Saudi Arabia",Gulf,gulf,2026-12-18,https://www.linkedin.com/jobs/view/4493841497
 70,37,planning,False,Eva Pharma,Senior Material Planner,"Giza, Egypt",Egypt,preferred,2026-11-17,https://apply.workable.com/j/893F01C92F
 70,186,qc,False,Eva Pharma,Quality Compliance Section Head,"Giza, Egypt",Egypt,preferred,2026-06-21,https://apply.workable.com/j/3357EEC1C9
 70,,qc,False,Grifols Egypt,Quality Control Supervisor (New Capital),"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/QXX9Y5RY
-60,1,planning,True,L'Oréal,Supply Planner - NYX,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-23,https://www.linkedin.com/jobs/view/4496901679
+60,1,planning,False,L'Oréal,Supply Planner - NYX,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-23,https://www.linkedin.com/jobs/view/4496901679
 60,53,qc,False,Eva Pharma,Biologics Quality Control Section Head,"6th of October City, Egypt",Egypt,preferred,2026-11-01,https://apply.workable.com/j/F8850E77C1
 60,92,qc,False,Eva Pharma,Quality Control Section Head,"6th of October City, Egypt",Egypt,preferred,2026-09-23,https://apply.workable.com/j/7A020AD5AC
 50,15,planning,False,Julphar,Specialist - Production Planning,"Ras Al khaima, United Arab Emirates",Gulf,gulf,9 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Specialist-Production-Planning/733707522/
+45,,qc,False,Grifols Egypt,Laboratory Quality Assurance Specialist,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/4RV94Y65
+45,,qc,False,Grifols Egypt,Lab Quality Assurance Specialist,"6th of October City, Giza Governorate, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L39599X8
 45,,qc,False,Grifols Egypt,Quality Control Testing Specialist,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/X963R85R
-45,,planning,True,Grifols Egypt,Senior Planning Specialist - New Cairo,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/V67XW866
+45,,planning,False,Grifols Egypt,Senior Planning Specialist - New Cairo,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/V67XW866
 40,480,qc,False,Eva Pharma,Quality Compliance Senior Specialist,"Giza, Egypt",Egypt,preferred,2025-08-31,https://apply.workable.com/j/7138F758AD
 40,,qc,False,Grifols Egypt,Lab Material Admin - New Capital,"New Cairo City, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/QXXWW45Y
 40,,qc,False,Grifols Egypt,Lab Material Admin - October,"New Cairo City, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L34VV358
@@ -22,7 +25,7 @@
 40,,qc,False,Grifols Egypt,Product Release Specialist,"New Cairo City, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/4RRR7YW7
 40,,qc,False,Grifols Egypt,Quality Control Testing Specialist (New Capital),"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L79WXXW3
 40,,qc,False,Grifols Egypt,Quality Systems Specialist,"New Cairo City, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L3466368
-40,,qc,True,Grifols Egypt,Validation Specialist,"New Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/7XW8Y6V3
+40,,qc,False,Grifols Egypt,Validation Specialist,"New Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/7XW8Y6V3
 35,99,planning,False,Eva Pharma,Production Planner,"6th of October City, Egypt",Egypt,preferred,2026-09-16,https://apply.workable.com/j/DB1425CB5C
 30,102,qc,False,Eva Pharma,Senior Quality Control Specialist,"Giza, Egypt",Egypt,preferred,2026-09-13,https://apply.workable.com/j/E2050FF459
 30,315,qc,False,Eva Pharma,Senior Quality Control Specialist,"6th of October City, Egypt",Egypt,preferred,2026-02-12,https://apply.workable.com/j/3799499D98
@@ -31,36 +34,36 @@
 20,325,qc,False,Eva Pharma,Senior Quality Control Specialist,"10th of Ramadan City, Egypt",Egypt,east,2026-02-02,https://apply.workable.com/j/C512996E32
 20,534,qc,False,Eva Pharma,Quality Control Specialist,"6th of October City, Egypt",Egypt,preferred,2025-07-08,https://apply.workable.com/j/F40A85DDF7
 10,191,qc,False,Eva Pharma,Quality Control Specialist,"10th of Ramadan City, Egypt",Egypt,east,2026-06-16,https://apply.workable.com/j/61D746D893
-0,0,,True,Amgen,"Senior Biopharmaceutical Rep –Immuno-Bone, UAE","Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-24,https://www.linkedin.com/jobs/view/4506151885
-0,0,,True,Boehringer Ingelheim,Specialty Care Partner,"Dammam, Eastern, Saudi Arabia",Gulf,gulf,2026-12-24,https://www.linkedin.com/jobs/view/4506171307
-0,0,,True,Henkel,Supply Planning Intern,"Dammam, Eastern, Saudi Arabia",Gulf,gulf,2026-12-24,https://www.linkedin.com/jobs/view/4506304162
+0,0,,False,Amgen,"Senior Biopharmaceutical Rep –Immuno-Bone, UAE","Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-24,https://www.linkedin.com/jobs/view/4506151885
+0,0,,False,Boehringer Ingelheim,Specialty Care Partner,"Dammam, Eastern, Saudi Arabia",Gulf,gulf,2026-12-24,https://www.linkedin.com/jobs/view/4506171307
+0,0,,False,Henkel,Supply Planning Intern,"Dammam, Eastern, Saudi Arabia",Gulf,gulf,2026-12-24,https://www.linkedin.com/jobs/view/4506304162
 0,0,,False,Julphar,Specialist - QA (Sterile),"Ras Al khaima, United Arab Emirates",Gulf,gulf,24 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Specialist-QA-%28Sterile%29/733126022/
-0,0,,True,Novo Nordisk,Sr Manager Consumer Insights & Analytics,Riyadh Region,Gulf,gulf,2026-12-24,https://www.linkedin.com/jobs/view/4504215622
+0,0,,False,Novo Nordisk,Sr Manager Consumer Insights & Analytics,Riyadh Region,Gulf,gulf,2026-12-24,https://www.linkedin.com/jobs/view/4504215622
 0,1,,False,Julphar,Jr. Specialist - Quality Assurance,"Ras Al khaima, United Arab Emirates",Gulf,gulf,23 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Jr_-Specialist-Quality-Assurance/733671322/
 0,1,,False,Julphar,Electronics Engineer,"Ras Al khaima, United Arab Emirates",Gulf,gulf,23 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Electronics-Engineer/733672422/
 0,1,,False,Julphar,Line Manager,"Dubai, United Arab Emirates",Gulf,gulf,23 Dec 2026,https://careers.julphar.net/job/Dubai-Line-Manager/733741422/
 0,2,,False,Julphar,Manager - Business Development,Egypt,Egypt,cairo,22 Dec 2026,https://careers.julphar.net/job/Manager-Business-Development/731876222/
 0,2,,False,Julphar,Specialist,"Ras Al khaima, United Arab Emirates",Gulf,gulf,22 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Specialist/733668422/
 0,2,,False,Julphar,Supervisor - Stores,"Ras Al khaima, United Arab Emirates",Gulf,gulf,22 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Supervisor-Stores/733668922/
-0,3,,True,Boehringer Ingelheim,Digital Engagement Manager,"Al Dar Al Baida District, Riyadh, Saudi Arabia",Gulf,gulf,2026-12-21,https://www.linkedin.com/jobs/view/4504802132
+0,3,,False,Boehringer Ingelheim,Digital Engagement Manager,"Al Dar Al Baida District, Riyadh, Saudi Arabia",Gulf,gulf,2026-12-21,https://www.linkedin.com/jobs/view/4504802132
 0,3,,False,Boehringer Ingelheim,Head of Strategic Account Management and Tender Management,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-21,https://www.linkedin.com/jobs/view/4502719534
 0,3,,False,Colgate-Palmolive,Customer Development Manager,"Jiddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-21,https://www.linkedin.com/jobs/view/4426228506
 0,3,,False,Julphar,Production Technician - Sterile,"Ras Al khaima, United Arab Emirates",Gulf,gulf,21 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician-Sterile/733733722/
 0,3,,False,Julphar,Machine Operator - Packaging,"Ras Al khaima, United Arab Emirates",Gulf,gulf,21 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Machine-Operator-Packaging/733733922/
 0,3,,False,Julphar,Machine Operator,"Ras Al khaima, United Arab Emirates",Gulf,gulf,21 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Machine-Operator/733734222/
 0,3,,False,Julphar,Sr. Product Manager,Egypt,Egypt,cairo,21 Dec 2026,https://careers.julphar.net/job/Sr_-Product-Manager/733734822/
-0,3,,True,Novo Nordisk,"Senior Manager, Executive Assistant  & Strategic Projects","Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-21,https://www.linkedin.com/jobs/view/4502893894
-0,4,,True,Lifera,Venture Setup Manager,"Riyadh, Saudi Arabia",Gulf,gulf,2026-12-20,https://www.linkedin.com/jobs/view/4503620221
+0,3,,False,Novo Nordisk,"Senior Manager, Executive Assistant  & Strategic Projects","Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-21,https://www.linkedin.com/jobs/view/4502893894
+0,4,,False,Lifera,Venture Setup Manager,"Riyadh, Saudi Arabia",Gulf,gulf,2026-12-20,https://www.linkedin.com/jobs/view/4503620221
 0,4,,False,SPIMACO,"Facilities Maintenance, Supervisor","Dammam, Eastern, Saudi Arabia",Gulf,gulf,2026-12-20,https://www.linkedin.com/jobs/view/4502826335
 0,6,,False,Boehringer Ingelheim,Specialty Care Partner,"Al Dar Al Baida District, Riyadh, Saudi Arabia",Gulf,gulf,2026-12-18,https://www.linkedin.com/jobs/view/4500800644
-0,6,,True,Boehringer Ingelheim,Head of Commercial Excellence IMETA,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-18,https://www.linkedin.com/jobs/view/4502082256
+0,6,,False,Boehringer Ingelheim,Head of Commercial Excellence IMETA,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-18,https://www.linkedin.com/jobs/view/4502082256
 0,6,,False,Julphar,Specialist - Tech Transfer,"Ras Al khaima, United Arab Emirates",Gulf,gulf,18 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Specialist-Tech-Transfer/732949422/
 0,7,,False,Henkel,Product & Technical Service Manager,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-17,https://www.linkedin.com/jobs/view/4494681177
 0,7,,False,Hikma,Medical Representative - Riyadh,"Riyadh, Riyadh, Saudi Arabia",Gulf,gulf,2026-12-17,https://www.linkedin.com/jobs/view/4491860752
 0,7,,False,Julphar,Production Technician,"Ras Al khaima, United Arab Emirates",Gulf,gulf,17 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician/733730222/
-0,7,,True,L'Oréal,Graduate Trainee - Medical Relations,"Jiddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-17,https://www.linkedin.com/jobs/view/4502453384
+0,7,,False,L'Oréal,Graduate Trainee - Medical Relations,"Jiddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-17,https://www.linkedin.com/jobs/view/4502453384
 0,7,,False,L'Oréal,Graduate Trainee - Supply Chain,"Jiddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-17,https://www.linkedin.com/jobs/view/4500969954
-0,7,,True,L'Oréal,Graduate Trainee - Finance,"Jiddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-17,https://www.linkedin.com/jobs/view/4502366635
+0,7,,False,L'Oréal,Graduate Trainee - Finance,"Jiddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-17,https://www.linkedin.com/jobs/view/4502366635
 0,8,,False,Hikma,Medical Representative - Jeddah,"Jiddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-16,https://www.linkedin.com/jobs/view/4502128014
 0,8,,False,Hikma,Medical Representative - Dammam,"Dammam, Eastern, Saudi Arabia",Gulf,gulf,2026-12-16,https://www.linkedin.com/jobs/view/4502118467
 0,8,,False,Julphar,Medical Representative,"Abu Dhabi, United Arab Emirates",Gulf,gulf,16 Dec 2026,https://careers.julphar.net/job/Abu-Dhabi-Medical-Representative/733726322/
@@ -71,6 +74,7 @@
 0,9,,False,Julphar,Assistant Supervisor - Packaging,"Ras Al khaima, United Arab Emirates",Gulf,gulf,15 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Assistant-Supervisor-Packaging/733720722/
 0,10,,False,Julphar,Manager - Engineering,Saudi Arabia,Gulf,gulf,14 Dec 2026,https://careers.julphar.net/job/Manager-Engineering/733399422/
 0,10,,False,L'Oréal,Graduate Trainee - Luxury Division,"Jiddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-14,https://www.linkedin.com/jobs/view/4500966973
+0,10,,False,Merck Group,"Head of Corporate Affairs, GMENAT","Riyadh, Riyadh, Saudi Arabia",Gulf,gulf,2026-12-14,https://www.linkedin.com/jobs/view/4501993262
 0,11,,False,Julphar,Manager - Business Development,United Arab Emirates,Gulf,gulf,13 Dec 2026,https://careers.julphar.net/job/Manager-Business-Development/732415622/
 0,11,,False,Julphar,Specialist - Direct Procurement,"Ras Al khaima, United Arab Emirates",Gulf,gulf,13 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Specialist-Direct-Procurement/732272022/
 0,11,,False,Tamer Group,Senior Information Technology Project Manager,"Jeddah, Makkah, Saudi Arabia",Gulf,gulf,2026-12-13,https://www.linkedin.com/jobs/view/4499595860
@@ -103,6 +107,7 @@
 0,20,,False,Henkel,Product Development Chemist Intern (UAE National) - Umm Al Quwain,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-04,https://www.linkedin.com/jobs/view/4464624934
 0,21,,False,Julphar,Specialist - Procurement,"Ras Al khaima, United Arab Emirates",Gulf,gulf,3 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Specialist-Procurement/733522422/
 0,22,,False,Julphar,Manager - Emiratization,"Ras Al khaima, United Arab Emirates",Gulf,gulf,2 Dec 2026,https://careers.julphar.net/job/Ras-Al-khaima-Manager-Emiratization/733616422/
+0,23,,False,Jamjoom Pharma,Senior Product Manager - Ophthalmology,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-12-01,https://www.linkedin.com/jobs/view/4496253178
 0,24,,False,Julphar,Technician,"Ras Al khaima, United Arab Emirates",Gulf,gulf,30 Nov 2026,https://careers.julphar.net/job/Ras-Al-khaima-Technician/733684922/
 0,25,,False,Boehringer Ingelheim,Compliance Specialist Coordinator IMETA,"Dubai, Dubai, United Arab Emirates",Gulf,gulf,2026-11-29,https://www.linkedin.com/jobs/view/4494620607
 0,25,,False,Hikma,Shipping Officer,"Riyadh, Riyadh, Saudi Arabia",Gulf,gulf,2026-11-29,https://www.linkedin.com/jobs/view/4494274855
@@ -304,9 +309,6 @@
 0,,,False,Grifols Egypt,IT SAP Basis Consultant,"New Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/8XR54393
 0,,,False,Grifols Egypt,IT Technical support Associate,"New Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/7XV949R3
 0,,,False,Grifols Egypt,IT Technical Support Specialist,"New Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/Y679X38V
-0,,,False,Grifols Egypt,Laboratory Quality Assurance Specialist,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/4RV94Y65
-0,,,False,Grifols Egypt,Lab Quality Assurance Manager - New Capital,"New Capital City, Cairo Governorate Desert, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/V67R7V88
-0,,,False,Grifols Egypt,Lab Quality Assurance Specialist,"6th of October City, Giza Governorate, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L39599X8
 0,,,False,Grifols Egypt,Lead Electrical Engineer,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L889YYRV
 0,,,False,Grifols Egypt,Logistics Associate,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/7XY5VY63
 0,,,False,Grifols Egypt,Logistics Warehouse Keeper,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/QY4WY5Y9
@@ -377,7 +379,7 @@
 0,,,False,Grifols Egypt,Quality Documentation Specialist,"New Cairo City, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/V66WR7RR
 0,,,False,Grifols Egypt,Quality Documentation Specialist,"New Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/W34VXWR6
 0,,,False,Grifols Egypt,Quality Material Specialist,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/RY98RRRX
-0,,,True,Grifols Egypt,Quality Material Specialist,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/W39R9579
+0,,,False,Grifols Egypt,Quality Material Specialist,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/W39R9579
 0,,,False,Grifols Egypt,Real Estate Manager,"New Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/8X7WY483
 0,,,False,Grifols Egypt,Refrigeration Technician,"6th of October City, Giza Governorate, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L64X6XV5
 0,,,False,Grifols Egypt,Refrigeration Technician (New Capital),"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/QWWVW77W
@@ -395,10 +397,10 @@
 0,,,False,Grifols Egypt,Senior Refrigeration Engineer,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/6368VW3W
 0,,,False,Grifols Egypt,Senior Refrigeration Technician,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/QVR3WR68
 0,,,False,Grifols Egypt,Supplier Qualification Manager,"New Cairo City, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/L96YY79Y
-0,,,True,Grifols Egypt,Travelling Center Manager,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/5W78R5W3
-0,,,True,Grifols Egypt,Travelling Training Specialist,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/X995746Y
-0,,,True,Grifols Egypt,Warehouse Keeper,"Al Muqattam City, El Mokattam, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/8XRR3R5V
-0,,,True,Grifols Egypt,Warehouse keeper (Ain Shams),"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/8X9X4VXR
-0,,,True,Grifols Egypt,Warehouse Keeper - Helwan,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/4R77VR57
-0,,,True,Grifols Egypt,Warehouse Keeper - Kobry El Kobba,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/3W77RWX8
-0,,,True,Grifols Egypt,Warehouse Keeper (October),"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/W39957X6
+0,,,False,Grifols Egypt,Travelling Center Manager,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/5W78R5W3
+0,,,False,Grifols Egypt,Travelling Training Specialist,"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/X995746Y
+0,,,False,Grifols Egypt,Warehouse Keeper,"Al Muqattam City, El Mokattam, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/8XRR3R5V
+0,,,False,Grifols Egypt,Warehouse keeper (Ain Shams),"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/8X9X4VXR
+0,,,False,Grifols Egypt,Warehouse Keeper - Helwan,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/4R77VR57
+0,,,False,Grifols Egypt,Warehouse Keeper - Kobry El Kobba,"Cairo, Egypt",Egypt,cairo,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/3W77RWX8
+0,,,False,Grifols Egypt,Warehouse Keeper (October),"6th of October City, Egypt",Egypt,preferred,,https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/W39957X6
