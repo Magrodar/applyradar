@@ -25,4 +25,5 @@ jobs:
           git config user.email "applyradar-bot@users.noreply.github.com"
           git add results seen_jobs.json
           git commit -m "Weekly scan $(date -u +%F)" || echo "No changes"
+          git pull --rebase -X theirs origin main  # main may have moved during the scan
           git push
