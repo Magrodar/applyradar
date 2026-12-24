@@ -305,7 +305,9 @@ def score(title):
     t = re.sub(r"\binterns?\b", "internship", t)  # so that "International" is not read as "intern"
     best = (0, None)
     for tid, tr in CFG["tracks"].items():
-        if any(w in t for w in tr["exclude_titles"]):
+        # QA titles stay out, except lab QA and quality compliance / QMS roles (Mahmoud, 24 Dec 2026)
+        lab_qa = any(w in t for w in tr.get("qa_allowed_with", []))
+        if any(w in t for w in tr["exclude_titles"] if not (lab_qa and w in tr.get("qa_words", []))):
             continue
         if not any(w in t for w in tr["keywords"]):
             continue
