@@ -21,6 +21,8 @@ BACKOFF = [90]          # one long wait after a 429, then give up on that compan
 ERRORS = []
 RUN_BUDGET = 70 * 60   # stop starting new companies after 70 min so results are always saved (job timeout is 90)
 STOP_AFTER_BLOCKS = 3  # if 3 companies on the same system in a row give up on 429, skip that system this run
+MANATAL_MAX_PAGES = 100  # 10 jobs a page; Grifols alone has 340 jobs (the old limit of 30 pages hid everything after "Quality S...")
+CARRY_DAYS = 21        # keep a skipped company's last known jobs for this long
 RATE_LIMITED = set()   # companies that gave up on 429 in this run
 
 
@@ -136,7 +138,7 @@ def manatal_jobs(c):
     """Manatal careers-page.com API, paginated."""
     url = f"https://www.careers-page.com/api/v1.0/c/{c['slug']}/jobs/"
     pages = 0
-    while url and pages < 30:
+    while url and pages < MANATAL_MAX_PAGES:
         r = requests.get(url, headers=HEADERS, timeout=30)
         r.raise_for_status()
         d = r.json()
@@ -147,6 +149,8 @@ def manatal_jobs(c):
                    "url": f"https://www.careers-page.com/{c['slug']}/job/{j.get('hash')}"}
         url, pages = d.get("next"), pages + 1
         time.sleep(PAUSE)
+    if url:  # never cut a list silently
+        ERRORS.append(f"{c['name']}: stopped at page {pages} of a longer list ({d.get('count')} jobs in total)")
 
 
 PAGE_HEADERS = {"User-Agent": HEADERS["User-Agent"], "Accept": "text/html", "Accept-Language": "en-US,en;q=0.9"}
@@ -296,7 +300,9 @@ def loc_state(text, region):
 
 
 def score(title):
-    t = " " + title.lower() + " "
+    # "Assistant Manager" is a manager-track grade, not a junior assistant
+    t = " " + title.lower().replace("assistant manager", "asst mgr") + " "
+    t = re.sub(r"\binterns?\b", "internship", t)  # so that "International" is not read as "intern"
     best = (0, None)
     for tid, tr in CFG["tracks"].items():
         if any(w in t for w in tr["exclude_titles"]):
@@ -318,14 +324,50 @@ def score(title):
     return best
 
 
+def load_previous():
+    """Last scan's jobs and the date each company was last read, so a blocked company doesn't disappear."""
+    try:
+        d = json.load(open(os.path.join(OUT, "jobs.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return [], {}
+    day = d.get("scanned_at", "")[:10]
+    checked = d.get("last_checked") or {j["company"]: day for j in d.get("jobs", [])}
+    return d.get("jobs", []), checked
+
+
+def scan_order(companies, last_checked):
+    """Workday last (it answers 429 to GitHub's servers); inside each system, longest-unread company first."""
+    return sorted(companies, key=lambda c: (c.get("ats", "workday") == "workday", last_checked.get(c["name"], "")))
+
+
+def carry_over(jobs, previous, last_checked, unread, today):
+    """Add the last known jobs of companies that could not be read this run."""
+    n = 0
+    for j in previous:
+        day = last_checked.get(j["company"])
+        if j["company"] not in unread or j["id"] in jobs or not day:
+            continue
+        gone = (today - datetime.date.fromisoformat(day)).days
+        if gone > CARRY_DAYS:
+            continue
+        j = dict(j, new=False, carried_from=day)
+        base = j.get("age_at_check", j.get("age_days"))
+        j["age_at_check"] = base
+        j["age_days"] = None if base is None else base + gone
+        jobs[j["id"]] = j
+        n += 1
+    return n
+
+
 def main():
     seen_path = os.path.join(HERE, "seen_jobs.json")
     seen = set(json.load(open(seen_path))) if os.path.exists(seen_path) else set()
     jobs, errors = {}, ERRORS
     skip = [x.lower() for x in CFG.get("excluded_companies", [])]
     started, streak, blocked = time.time(), {}, {}
-    # Workday sites last: they are the ones that answer 429 to GitHub's servers, so every other source finishes first
-    companies = sorted(CFG["companies"], key=lambda c: c.get("ats", "workday") == "workday")
+    previous, last_checked = load_previous()
+    companies = scan_order(CFG["companies"], last_checked)
+    today, read_now = datetime.date.today(), set()
     for c in companies:
         if c["name"].lower() in skip:
             continue
@@ -336,6 +378,7 @@ def main():
         if ats in blocked:
             blocked[ats].append(c["name"])
             continue
+        n_err = len(errors)
         try:
             for j in SOURCES[ats](c):
                 reg = region_of(j["location"])
@@ -363,6 +406,8 @@ def main():
                 }
         except Exception as e:
             errors.append(f"{c['name']} ({ats}): {e}")
+        if c["name"] not in RATE_LIMITED and len(errors) == n_err:
+            read_now.add(c["name"])
         streak[ats] = streak.get(ats, 0) + 1 if c["name"] in RATE_LIMITED else 0
         if streak[ats] >= STOP_AFTER_BLOCKS:
             blocked[ats] = []
@@ -373,10 +418,15 @@ def main():
             errors.append(f"{ats}: {STOP_AFTER_BLOCKS} companies in a row answered 429, so these were skipped "
                           f"this run: {', '.join(names)}")
 
+    unread = {c["name"] for c in companies if c["name"].lower() not in skip} - read_now
+    carried = carry_over(jobs, previous, last_checked, unread, today)
+    last_checked.update({name: today.isoformat() for name in read_now})
+    print(f"{len(unread)} companies not read, {carried} of their earlier jobs kept", flush=True)
     rows = [j for j in jobs.values() if j["loc"] != "hidden"]
     rows.sort(key=lambda j: (-j["fit"], j["age_days"] if j["age_days"] is not None else 999, j["company"]))
     matched = [j for j in rows if j["track"]]
-    json.dump({"scanned_at": datetime.datetime.utcnow().isoformat() + "Z", "jobs": rows, "errors": errors},
+    json.dump({"scanned_at": datetime.datetime.utcnow().isoformat() + "Z", "jobs": rows, "errors": errors,
+               "last_checked": last_checked, "unread": sorted(unread)},
               open(os.path.join(OUT, "jobs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, "jobs.csv"), "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=["fit", "age_days", "track", "new", "company", "title", "location", "region", "loc", "posted", "url"],
