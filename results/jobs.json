@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-24T22:30:54.610167Z",
+ "scanned_at": "2026-12-27T13:40:02.428968Z",
  "jobs": [
   {
    "id": "grifols-egypt-for-pl-L9Y5X474",
@@ -23,7 +23,7 @@
    "key": "grifols-egypt-for-pl-V67R7V88",
    "company": "Grifols Egypt",
    "title": "Lab Quality Assurance Manager - New Capital",
-   "location": "New Capital City, Cairo Governorate Desert, Egypt",
+   "location": "New Cairo, Egypt",
    "region": "Egypt",
    "posted": "",
    "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/V67R7V88",
@@ -81,7 +81,7 @@
    "source": "linkedin",
    "fit": 70,
    "track": "planning",
-   "age_days": 1,
+   "age_days": 4,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -98,7 +98,7 @@
    "source": "linkedin",
    "fit": 70,
    "track": "planning",
-   "age_days": 6,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -115,7 +115,7 @@
    "source": "workable",
    "fit": 70,
    "track": "planning",
-   "age_days": 37,
+   "age_days": 40,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -132,7 +132,7 @@
    "source": "workable",
    "fit": 70,
    "track": "qc",
-   "age_days": 186,
+   "age_days": 189,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -166,10 +166,12 @@
    "source": "linkedin",
    "fit": 60,
    "track": "planning",
-   "age_days": 1,
+   "age_days": 4,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 1
   },
   {
    "id": "eva-pharma-F8850E77C1",
@@ -183,7 +185,7 @@
    "source": "workable",
    "fit": 60,
    "track": "qc",
-   "age_days": 53,
+   "age_days": 56,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -200,7 +202,7 @@
    "source": "workable",
    "fit": 60,
    "track": "qc",
-   "age_days": 92,
+   "age_days": 95,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -217,12 +219,27 @@
    "source": "successfactors",
    "fit": 50,
    "track": "planning",
-   "age_days": 15,
+   "age_days": 18,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 15
+   "new": false
+  },
+  {
+   "id": "grifols-egypt-for-pl-5W7XX8X5",
+   "key": "grifols-egypt-for-pl-5W7XX8X5",
+   "company": "Grifols Egypt",
+   "title": "Final Product Release Specialist",
+   "location": "6th of October City, Egypt",
+   "region": "Egypt",
+   "posted": "",
+   "url": "https://www.careers-page.com/grifols-egypt-for-plasma-derivatives/job/5W7XX8X5",
+   "source": "manatal",
+   "fit": 45,
+   "track": "qc",
+   "age_days": null,
+   "loc": "preferred",
+   "tags": [],
+   "new": true
   },
   {
    "id": "grifols-egypt-for-pl-4RV94Y65",
@@ -293,6 +310,23 @@
    "new": false
   },
   {
+   "id": "gsk-452817",
+   "key": "gsk-452817",
+   "company": "GSK",
+   "title": "Analytical Technical Services Analyst",
+   "location": "Egypt - Cairo",
+   "region": "Egypt",
+   "posted": "Posted 5 Days Ago",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Egypt---Cairo/Analytical-Technical-Services-Analyst_452817",
+   "source": "workday",
+   "fit": 40,
+   "track": "qc",
+   "age_days": 5,
+   "loc": "cairo",
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "eva-pharma-7138F758AD",
    "key": "eva-pharma-7138F758AD",
    "company": "Eva Pharma",
@@ -304,7 +338,7 @@
    "source": "workable",
    "fit": 40,
    "track": "qc",
-   "age_days": 480,
+   "age_days": 483,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -474,7 +508,7 @@
    "source": "workable",
    "fit": 35,
    "track": "planning",
-   "age_days": 99,
+   "age_days": 102,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -491,7 +525,7 @@
    "source": "workable",
    "fit": 30,
    "track": "qc",
-   "age_days": 102,
+   "age_days": 105,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -508,7 +542,7 @@
    "source": "workable",
    "fit": 30,
    "track": "qc",
-   "age_days": 315,
+   "age_days": 318,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -525,7 +559,7 @@
    "source": "workable",
    "fit": 25,
    "track": "planning",
-   "age_days": 171,
+   "age_days": 174,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -542,7 +576,7 @@
    "source": "workable",
    "fit": 20,
    "track": "qc",
-   "age_days": 98,
+   "age_days": 101,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -559,7 +593,7 @@
    "source": "workable",
    "fit": 20,
    "track": "qc",
-   "age_days": 325,
+   "age_days": 328,
    "loc": "east",
    "tags": [
     "East"
@@ -578,7 +612,7 @@
    "source": "workable",
    "fit": 20,
    "track": "qc",
-   "age_days": 534,
+   "age_days": 537,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -595,12 +629,182 @@
    "source": "workable",
    "fit": 10,
    "track": "qc",
-   "age_days": 191,
+   "age_days": 194,
    "loc": "east",
    "tags": [
     "East"
    ],
    "new": false
+  },
+  {
+   "id": "sf-julphar-733609622",
+   "key": "sf-julphar-733609622",
+   "company": "Julphar",
+   "title": "Sr. Manager - Quality MSAT",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "27 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Sr_-Manager-Quality-MSAT/733609622/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 0,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "li-4505528252",
+   "key": "li-4505528252",
+   "company": "Tamer Group",
+   "title": "Unit Manager",
+   "location": "Al Khobar, Eastern, Saudi Arabia",
+   "region": "Gulf",
+   "posted": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4505528252",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 0,
+   "loc": "gulf",
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "li-4480071036",
+   "key": "li-4480071036",
+   "company": "Beiersdorf",
+   "title": "Key Account Manager - KSA",
+   "location": "Jeddah, Makkah, Saudi Arabia",
+   "region": "Gulf",
+   "posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4480071036",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 1,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733053522",
+   "key": "sf-julphar-733053522",
+   "company": "Julphar",
+   "title": "Manager-Technical",
+   "location": "Saudi Arabia",
+   "region": "Gulf",
+   "posted": "26 Dec 2026",
+   "url": "https://careers.julphar.net/job/Manager-Technical/733053522/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 1,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "li-4502082256",
+   "key": "li-4502082256",
+   "company": "Boehringer Ingelheim",
+   "title": "Head of Commercial Excellence IMETA",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4502082256",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 2,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "li-4464624934",
+   "key": "li-4464624934",
+   "company": "Henkel",
+   "title": "Product Development Chemist Intern (UAE National) - Umm Al Quwain",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4464624934",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 2,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733679022",
+   "key": "sf-julphar-733679022",
+   "company": "Julphar",
+   "title": "Assistant Engineer - Mechanical",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "25 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Assistant-Engineer-Mechanical/733679022/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 2,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733509822",
+   "key": "sf-julphar-733509822",
+   "company": "Julphar",
+   "title": "Julphar Talent Pool",
+   "location": "United Arab Emirates",
+   "region": "Gulf",
+   "posted": "25 Dec 2026",
+   "url": "https://careers.julphar.net/job/Julphar-Talent-Pool/733509822/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 2,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733747222",
+   "key": "sf-julphar-733747222",
+   "company": "Julphar",
+   "title": "Production Technician",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "25 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician/733747222/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 2,
+   "loc": "gulf",
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "sf-julphar-733747122",
+   "key": "sf-julphar-733747122",
+   "company": "Julphar",
+   "title": "Supervisor - Packaging",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "25 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Supervisor-Packaging/733747122/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 2,
+   "loc": "gulf",
+   "tags": [],
+   "new": true
   },
   {
    "id": "li-4506151885",
@@ -614,10 +818,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 0,
+   "age_days": 3,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 0
   },
   {
    "id": "li-4506171307",
@@ -631,12 +837,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 0,
+   "age_days": 3,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 0
+   "new": false
   },
   {
    "id": "li-4506304162",
@@ -650,7 +854,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 0,
+   "age_days": 3,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -667,7 +871,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 0,
+   "age_days": 3,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -684,7 +888,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 0,
+   "age_days": 3,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -701,7 +905,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 1,
+   "age_days": 4,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -718,7 +922,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 1,
+   "age_days": 4,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -735,25 +939,8 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 1,
+   "age_days": 4,
    "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-731876222",
-   "key": "sf-julphar-731876222",
-   "company": "Julphar",
-   "title": "Manager - Business Development",
-   "location": "Egypt",
-   "region": "Egypt",
-   "posted": "22 Dec 2026",
-   "url": "https://careers.julphar.net/job/Manager-Business-Development/731876222/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 2,
-   "loc": "cairo",
    "tags": [],
    "new": false
   },
@@ -769,7 +956,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 2,
+   "age_days": 5,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -786,8 +973,25 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 2,
+   "age_days": 5,
    "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-731876222",
+   "key": "sf-julphar-731876222",
+   "company": "Julphar",
+   "title": "Manager - Business Development",
+   "location": "Egypt",
+   "region": "Egypt",
+   "posted": "22 Dec 2026",
+   "url": "https://careers.julphar.net/job/Manager-Business-Development/731876222/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 5,
+   "loc": "cairo",
    "tags": [],
    "new": false
   },
@@ -803,12 +1007,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 3,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 3
+   "new": false
   },
   {
    "id": "li-4502719534",
@@ -822,12 +1024,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 3,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 3
+   "new": false
   },
   {
    "id": "li-4426228506",
@@ -841,41 +1041,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 3,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-733733722",
-   "key": "sf-julphar-733733722",
-   "company": "Julphar",
-   "title": "Production Technician - Sterile",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "21 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician-Sterile/733733722/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 3,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-733733922",
-   "key": "sf-julphar-733733922",
-   "company": "Julphar",
-   "title": "Machine Operator - Packaging",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "21 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Machine-Operator-Packaging/733733922/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 3,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -892,7 +1058,24 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 3,
+   "age_days": 6,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733733722",
+   "key": "sf-julphar-733733722",
+   "company": "Julphar",
+   "title": "Production Technician - Sterile",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "21 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician-Sterile/733733722/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -909,8 +1092,25 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 3,
+   "age_days": 6,
    "loc": "cairo",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733733922",
+   "key": "sf-julphar-733733922",
+   "company": "Julphar",
+   "title": "Machine Operator - Packaging",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "21 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Machine-Operator-Packaging/733733922/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 6,
+   "loc": "gulf",
    "tags": [],
    "new": false
   },
@@ -926,10 +1126,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 3,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 3
   },
   {
    "id": "li-4503620221",
@@ -943,7 +1145,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 4,
+   "age_days": 7,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -960,48 +1162,27 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 4,
+   "age_days": 7,
    "loc": "gulf",
    "tags": [],
    "new": false
   },
   {
-   "id": "li-4500800644",
-   "key": "li-4500800644",
-   "company": "Boehringer Ingelheim",
-   "title": "Specialty Care Partner",
-   "location": "Al Dar Al Baida District, Riyadh, Saudi Arabia",
-   "region": "Gulf",
-   "posted": "2026-12-18",
-   "url": "https://www.linkedin.com/jobs/view/4500800644",
-   "source": "linkedin",
+   "id": "gsk-453517-1",
+   "key": "gsk-453517-1",
+   "company": "GSK",
+   "title": "Country Medical Director",
+   "location": "Egypt - Cairo",
+   "region": "Egypt",
+   "posted": "Posted 9 Days Ago",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Egypt---Cairo/Country-Medical-Director_453517-1",
+   "source": "workday",
    "fit": 0,
    "track": null,
-   "age_days": 6,
-   "loc": "gulf",
+   "age_days": 9,
+   "loc": "cairo",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 6
-  },
-  {
-   "id": "li-4502082256",
-   "key": "li-4502082256",
-   "company": "Boehringer Ingelheim",
-   "title": "Head of Commercial Excellence IMETA",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "2026-12-18",
-   "url": "https://www.linkedin.com/jobs/view/4502082256",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 6,
-   "loc": "gulf",
-   "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 6
+   "new": true
   },
   {
    "id": "sf-julphar-732949422",
@@ -1015,7 +1196,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1032,7 +1213,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 7,
+   "age_days": 10,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1049,10 +1230,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 7,
+   "age_days": 10,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 7
   },
   {
    "id": "sf-julphar-733730222",
@@ -1066,7 +1249,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 7,
+   "age_days": 10,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1083,7 +1266,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 7,
+   "age_days": 10,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1100,7 +1283,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 7,
+   "age_days": 10,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1117,7 +1300,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 7,
+   "age_days": 10,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1134,10 +1317,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 8,
+   "age_days": 11,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 8
   },
   {
    "id": "li-4502118467",
@@ -1151,10 +1336,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 8,
+   "age_days": 11,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 8
   },
   {
    "id": "sf-julphar-733726322",
@@ -1168,7 +1355,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 8,
+   "age_days": 11,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1185,7 +1372,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 8,
+   "age_days": 11,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1202,7 +1389,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 8,
+   "age_days": 11,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1219,7 +1406,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 8,
+   "age_days": 11,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1236,7 +1423,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 8,
+   "age_days": 11,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1253,7 +1440,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 9,
+   "age_days": 12,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1270,12 +1457,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 10,
+   "age_days": 13,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 10
+   "new": false
   },
   {
    "id": "li-4500966973",
@@ -1289,7 +1474,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 10,
+   "age_days": 13,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1306,7 +1491,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 10,
+   "age_days": 13,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1323,12 +1508,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 11,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 11
+   "new": false
   },
   {
    "id": "sf-julphar-732272022",
@@ -1342,12 +1525,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 11,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 11
+   "new": false
   },
   {
    "id": "li-4499595860",
@@ -1361,7 +1542,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 11,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1378,7 +1559,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 12,
+   "age_days": 15,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1395,12 +1576,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 12,
+   "age_days": 15,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 12
+   "new": false
   },
   {
    "id": "sf-julphar-733712022",
@@ -1414,12 +1593,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 13,
+   "age_days": 16,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 13
+   "new": false
   },
   {
    "id": "li-4492135826",
@@ -1433,7 +1610,24 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 14,
+   "age_days": 17,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733006722",
+   "key": "sf-julphar-733006722",
+   "company": "Julphar",
+   "title": "Head - Mergers & Acquisitions",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "10 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Head-Mergers-&-Acquisitions/733006722/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 17,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1450,31 +1644,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 14,
+   "age_days": 17,
    "loc": "cairo",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 14
-  },
-  {
-   "id": "sf-julphar-733006722",
-   "key": "sf-julphar-733006722",
-   "company": "Julphar",
-   "title": "Head - Mergers & Acquisitions",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "10 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Head-Mergers-&-Acquisitions/733006722/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 14,
-   "loc": "gulf",
-   "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 14
+   "new": false
   },
   {
    "id": "sf-julphar-733709022",
@@ -1488,12 +1661,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 14,
+   "age_days": 17,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 14
+   "new": false
   },
   {
    "id": "li-4498754780",
@@ -1507,10 +1678,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 14,
+   "age_days": 17,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 14
   },
   {
    "id": "li-4498307020",
@@ -1524,10 +1697,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 15,
+   "age_days": 18,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 15
   },
   {
    "id": "li-4498302193",
@@ -1541,10 +1716,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 15,
+   "age_days": 18,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 15
   },
   {
    "id": "sf-julphar-732468422",
@@ -1558,12 +1735,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 15,
+   "age_days": 18,
    "loc": "cairo",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 15
+   "new": false
   },
   {
    "id": "sf-julphar-733705722",
@@ -1577,12 +1752,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 15,
+   "age_days": 18,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 15
+   "new": false
   },
   {
    "id": "li-4496866520",
@@ -1596,7 +1769,41 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 16,
+   "age_days": 19,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733702422",
+   "key": "sf-julphar-733702422",
+   "company": "Julphar",
+   "title": "Sr. Pharmacist",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "8 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Sr_-Pharmacist/733702422/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 19,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733702522",
+   "key": "sf-julphar-733702522",
+   "company": "Julphar",
+   "title": "Production - Technician",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "8 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician/733702522/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 19,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1613,50 +1820,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 16,
+   "age_days": 19,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 16
-  },
-  {
-   "id": "sf-julphar-733702422",
-   "key": "sf-julphar-733702422",
-   "company": "Julphar",
-   "title": "Sr. Pharmacist",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "8 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Sr_-Pharmacist/733702422/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 16,
-   "loc": "gulf",
-   "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 16
-  },
-  {
-   "id": "sf-julphar-733702522",
-   "key": "sf-julphar-733702522",
-   "company": "Julphar",
-   "title": "Production - Technician",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "8 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician/733702522/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 16,
-   "loc": "gulf",
-   "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 16
+   "new": false
   },
   {
    "id": "sf-julphar-733702622",
@@ -1670,12 +1837,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 16,
+   "age_days": 19,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 16
+   "new": false
   },
   {
    "id": "eva-pharma-20754694F1",
@@ -1689,7 +1854,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -1706,7 +1871,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -1723,7 +1888,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -1740,12 +1905,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 17
+   "new": false
   },
   {
    "id": "sf-julphar-733373222",
@@ -1759,26 +1922,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 18,
-   "loc": "gulf",
-   "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 18
-  },
-  {
-   "id": "li-4482114947",
-   "key": "li-4482114947",
-   "company": "Henkel",
-   "title": "Regional Process Engineering Manager - Dammam",
-   "location": "Dammam, Eastern, Saudi Arabia",
-   "region": "Gulf",
-   "posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4482114947",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 19,
+   "age_days": 21,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1795,12 +1939,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 19,
+   "age_days": 22,
    "loc": "cairo",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 19
+   "new": false
   },
   {
    "id": "li-4496026342",
@@ -1814,44 +1956,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 20,
+   "age_days": 23,
    "loc": "gulf",
    "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4480071036",
-   "key": "li-4480071036",
-   "company": "Beiersdorf",
-   "title": "Key Account Manager - KSA",
-   "location": "Jeddah, Makkah, Saudi Arabia",
-   "region": "Gulf",
-   "posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4480071036",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 20,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4464624934",
-   "key": "li-4464624934",
-   "company": "Henkel",
-   "title": "Product Development Chemist Intern (UAE National) - Umm Al Quwain",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4464624934",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 20,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 20
   },
   {
    "id": "sf-julphar-733522422",
@@ -1865,12 +1975,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 21,
+   "age_days": 24,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 21
+   "new": false
   },
   {
    "id": "sf-julphar-733616422",
@@ -1884,12 +1992,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 22,
+   "age_days": 25,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 22
+   "new": false
   },
   {
    "id": "li-4496253178",
@@ -1903,7 +2009,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 23,
+   "age_days": 26,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1920,12 +2026,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 24,
+   "age_days": 27,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 24
+   "new": false
   },
   {
    "id": "li-4494620607",
@@ -1939,12 +2043,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 25,
+   "age_days": 28,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 25
+   "new": false
   },
   {
    "id": "li-4494274855",
@@ -1958,48 +2060,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 25,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-733609622",
-   "key": "sf-julphar-733609622",
-   "company": "Julphar",
-   "title": "Sr. Manager - Quality MSAT",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "28 Nov 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Sr_-Manager-Quality-MSAT/733609622/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 26,
+   "age_days": 28,
    "loc": "gulf",
    "tags": [],
    "new": false,
    "carried_from": "2026-12-24",
-   "age_at_check": 26
-  },
-  {
-   "id": "sf-julphar-733053522",
-   "key": "sf-julphar-733053522",
-   "company": "Julphar",
-   "title": "Manager-Technical",
-   "location": "Saudi Arabia",
-   "region": "Gulf",
-   "posted": "27 Nov 2026",
-   "url": "https://careers.julphar.net/job/Manager-Technical/733053522/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 27,
-   "loc": "gulf",
-   "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 27
+   "age_at_check": 25
   },
   {
    "id": "eva-pharma-C270FA1F05",
@@ -2013,48 +2079,10 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 28,
+   "age_days": 31,
    "loc": "gulf",
    "tags": [],
    "new": false
-  },
-  {
-   "id": "sf-julphar-733509822",
-   "key": "sf-julphar-733509822",
-   "company": "Julphar",
-   "title": "Julphar Talent Pool",
-   "location": "United Arab Emirates",
-   "region": "Gulf",
-   "posted": "26 Nov 2026",
-   "url": "https://careers.julphar.net/job/Julphar-Talent-Pool/733509822/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 28,
-   "loc": "gulf",
-   "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 28
-  },
-  {
-   "id": "sf-julphar-733679022",
-   "key": "sf-julphar-733679022",
-   "company": "Julphar",
-   "title": "Assistant Engineer - Mechanical",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "26 Nov 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Assistant-Engineer-Mechanical/733679022/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 28,
-   "loc": "gulf",
-   "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 28
   },
   {
    "id": "li-4495029694",
@@ -2068,7 +2096,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 28,
+   "age_days": 31,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -2085,12 +2113,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 37,
+   "age_days": 40,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 37
+   "new": false
   },
   {
    "id": "eva-pharma-E173468904",
@@ -2104,7 +2130,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 37,
+   "age_days": 40,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2121,12 +2147,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 38,
+   "age_days": 41,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 38
+   "new": false
   },
   {
    "id": "li-4490126573",
@@ -2140,12 +2164,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 38,
+   "age_days": 41,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 38
+   "new": false
   },
   {
    "id": "eva-pharma-D518FEAA66",
@@ -2159,7 +2181,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 49,
+   "age_days": 52,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2176,7 +2198,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 51,
+   "age_days": 54,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2193,7 +2215,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 51,
+   "age_days": 54,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2210,7 +2232,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 56,
+   "age_days": 59,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2227,7 +2249,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 56,
+   "age_days": 59,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2244,7 +2266,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 65,
+   "age_days": 68,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2261,7 +2283,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 65,
+   "age_days": 68,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2278,7 +2300,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 71,
+   "age_days": 74,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2295,7 +2317,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 71,
+   "age_days": 74,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2312,7 +2334,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 71,
+   "age_days": 74,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2329,7 +2351,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 78,
+   "age_days": 81,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2346,7 +2368,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 79,
+   "age_days": 82,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2363,7 +2385,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 91,
+   "age_days": 94,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2380,7 +2402,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 100,
+   "age_days": 103,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2397,7 +2419,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 102,
+   "age_days": 105,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2414,7 +2436,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 106,
+   "age_days": 109,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2431,7 +2453,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 116,
+   "age_days": 119,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2448,7 +2470,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 122,
+   "age_days": 125,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2465,7 +2487,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 122,
+   "age_days": 125,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2482,7 +2504,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 122,
+   "age_days": 125,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -2499,7 +2521,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 134,
+   "age_days": 137,
    "loc": "east",
    "tags": [
     "East"
@@ -2518,7 +2540,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 141,
+   "age_days": 144,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2535,10 +2557,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 146,
+   "age_days": 149,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 146
   },
   {
    "id": "eva-pharma-38EFAD1985",
@@ -2552,7 +2576,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 157,
+   "age_days": 160,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2569,7 +2593,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 157,
+   "age_days": 160,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2586,7 +2610,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 158,
+   "age_days": 161,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2603,7 +2627,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 163,
+   "age_days": 166,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -2620,7 +2644,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 163,
+   "age_days": 166,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -2637,7 +2661,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 164,
+   "age_days": 167,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2654,7 +2678,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 165,
+   "age_days": 168,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2671,7 +2695,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 178,
+   "age_days": 181,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2688,7 +2712,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 186,
+   "age_days": 189,
    "loc": "east",
    "tags": [
     "East"
@@ -2707,7 +2731,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 192,
+   "age_days": 195,
    "loc": "east",
    "tags": [
     "East"
@@ -2726,7 +2750,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 193,
+   "age_days": 196,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2743,7 +2767,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 196,
+   "age_days": 199,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2760,7 +2784,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 203,
+   "age_days": 206,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2777,7 +2801,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 204,
+   "age_days": 207,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2794,7 +2818,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 204,
+   "age_days": 207,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2811,7 +2835,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 206,
+   "age_days": 209,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2828,7 +2852,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 213,
+   "age_days": 216,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2845,7 +2869,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 217,
+   "age_days": 220,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2862,7 +2886,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 226,
+   "age_days": 229,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2879,7 +2903,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 241,
+   "age_days": 244,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2896,7 +2920,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 242,
+   "age_days": 245,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2913,7 +2937,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 245,
+   "age_days": 248,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2930,7 +2954,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 245,
+   "age_days": 248,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2947,7 +2971,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 245,
+   "age_days": 248,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2964,7 +2988,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 245,
+   "age_days": 248,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2981,7 +3005,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 247,
+   "age_days": 250,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2998,7 +3022,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 260,
+   "age_days": 263,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3015,7 +3039,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 290,
+   "age_days": 293,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3032,7 +3056,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 304,
+   "age_days": 307,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3049,7 +3073,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 312,
+   "age_days": 315,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3066,7 +3090,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 312,
+   "age_days": 315,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3083,7 +3107,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 315,
+   "age_days": 318,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3100,7 +3124,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 316,
+   "age_days": 319,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3117,7 +3141,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 331,
+   "age_days": 334,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3134,7 +3158,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 348,
+   "age_days": 351,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3151,7 +3175,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 348,
+   "age_days": 351,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3168,7 +3192,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 366,
+   "age_days": 369,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3185,7 +3209,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 378,
+   "age_days": 381,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3202,7 +3226,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 380,
+   "age_days": 383,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3219,7 +3243,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 389,
+   "age_days": 392,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3236,7 +3260,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 406,
+   "age_days": 409,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3253,7 +3277,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 414,
+   "age_days": 417,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3270,7 +3294,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 422,
+   "age_days": 425,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3287,7 +3311,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 451,
+   "age_days": 454,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3304,7 +3328,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 463,
+   "age_days": 466,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3321,7 +3345,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 490,
+   "age_days": 493,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3338,7 +3362,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 504,
+   "age_days": 507,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3355,7 +3379,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 523,
+   "age_days": 526,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3372,7 +3396,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 525,
+   "age_days": 528,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3389,7 +3413,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 529,
+   "age_days": 532,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3406,7 +3430,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 532,
+   "age_days": 535,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3423,7 +3447,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 534,
+   "age_days": 537,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3440,7 +3464,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 534,
+   "age_days": 537,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -6966,68 +6990,76 @@
   }
  ],
  "errors": [
-  "Julphar (successfactors): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "Hikma / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Hikma / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Jamjoom Pharma / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
   "Sudair Pharma / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Boehringer Ingelheim / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "GSK / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
+  "Kuwait Saudi Pharmaceutical Industries / LinkedIn Kuwait: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Oman Pharmaceutical Products / LinkedIn Oman: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Novo Nordisk / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Amgen / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "L'Oréal / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "GSK / Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
   "Novartis / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
   "Pfizer / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
   "workday: 3 companies in a row answered 429, so these were skipped this run: Viatris, AstraZeneca, Sanofi, P&G, Unilever, MSD, Roche, Eli Lilly, Bristol Myers Squibb, Johnson & Johnson, Sandoz, Haleon, Abbott, Takeda, Bayer, Kenvue, Organon"
  ],
  "last_checked": {
-  "Grifols Egypt": "2026-12-24",
-  "SPIMACO": "2026-12-24",
-  "Eva Pharma": "2026-12-24",
-  "Julphar": "2026-12-24",
+  "Grifols Egypt": "2026-12-27",
+  "SPIMACO": "2026-12-27",
+  "Eva Pharma": "2026-12-27",
+  "Julphar": "2026-12-27",
   "Hikma": "2026-12-24",
-  "Avalon Pharma": "2026-12-24",
+  "Avalon Pharma": "2026-12-27",
   "Jamjoom Pharma": "2026-12-24",
   "Sudair Pharma": "2026-12-24",
-  "Life Pharma": "2026-12-24",
-  "Globalpharma": "2026-12-24",
-  "Colgate-Palmolive": "2026-12-24",
-  "Neopharma": "2026-12-24",
-  "Reckitt": "2026-12-24",
-  "Arabian Oud": "2026-12-24",
-  "Ajmal Perfumes": "2026-12-24",
-  "Tamer Group": "2026-12-24",
-  "Nahdi Medical Company": "2026-12-24",
-  "Boehringer Ingelheim": "2026-12-24",
-  "Henkel": "2026-12-24",
-  "Lifera": "2026-12-24",
-  "NUPCO": "2026-12-24",
+  "Life Pharma": "2026-12-27",
+  "Globalpharma": "2026-12-27",
+  "Colgate-Palmolive": "2026-12-27",
+  "Neopharma": "2026-12-27",
+  "Reckitt": "2026-12-27",
+  "Arabian Oud": "2026-12-27",
+  "Ajmal Perfumes": "2026-12-27",
+  "Tamer Group": "2026-12-27",
+  "Nahdi Medical Company": "2026-12-27",
+  "Boehringer Ingelheim": "2026-12-27",
+  "Henkel": "2026-12-27",
+  "Lifera": "2026-12-27",
+  "NUPCO": "2026-12-27",
   "Oman Pharmaceutical Products": "2026-12-24",
   "Amgen": "2026-12-24",
-  "Arabio": "2026-12-24",
-  "National Pharmaceutical Industries": "2026-12-24",
-  "Sterling Perfumes Industries": "2026-12-24",
-  "Al-Jazeera Pharmaceutical Industries": "2026-12-24",
-  "Beiersdorf": "2026-12-24",
+  "Arabio": "2026-12-27",
+  "National Pharmaceutical Industries": "2026-12-27",
+  "Sterling Perfumes Industries": "2026-12-27",
+  "Al-Jazeera Pharmaceutical Industries": "2026-12-27",
+  "Beiersdorf": "2026-12-27",
   "Kuwait Saudi Pharmaceutical Industries": "2026-12-24",
-  "Pharmax Pharmaceuticals": "2026-12-24",
+  "Pharmax Pharmaceuticals": "2026-12-27",
   "L'Oréal": "2026-12-24",
-  "Gulf Inject": "2026-12-24",
+  "Gulf Inject": "2026-12-27",
   "Novo Nordisk": "2026-12-24",
-  "Qatar Pharma": "2026-12-24",
-  "Merck Group": "2026-12-24",
-  "Tabuk Pharmaceuticals": "2026-12-24"
+  "Qatar Pharma": "2026-12-27",
+  "Merck Group": "2026-12-27",
+  "Tabuk Pharmaceuticals": "2026-12-27"
  },
  "unread": [
   "Abbott",
+  "Amgen",
   "AstraZeneca",
   "Bayer",
-  "Boehringer Ingelheim",
   "Bristol Myers Squibb",
   "Eli Lilly",
   "GSK",
   "Haleon",
   "Hikma",
+  "Jamjoom Pharma",
   "Johnson & Johnson",
-  "Julphar",
   "Kenvue",
+  "Kuwait Saudi Pharmaceutical Industries",
+  "L'Oréal",
   "MSD",
   "Novartis",
+  "Novo Nordisk",
+  "Oman Pharmaceutical Products",
   "Organon",
   "P&G",
   "Pfizer",
