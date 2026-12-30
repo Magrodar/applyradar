@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-27T13:40:02.428968Z",
+ "scanned_at": "2026-12-30T13:54:55.387324Z",
  "jobs": [
   {
    "id": "grifols-egypt-for-pl-L9Y5X474",
@@ -16,7 +16,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V67R7V88",
@@ -33,7 +35,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X973V86Y",
@@ -50,7 +54,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X756VV5",
@@ -67,7 +73,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "li-4505903976",
@@ -81,10 +89,12 @@
    "source": "linkedin",
    "fit": 70,
    "track": "planning",
-   "age_days": 4,
+   "age_days": 7,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 4
   },
   {
    "id": "li-4493841497",
@@ -98,10 +108,12 @@
    "source": "linkedin",
    "fit": 70,
    "track": "planning",
-   "age_days": 9,
+   "age_days": 12,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 9
   },
   {
    "id": "eva-pharma-893F01C92F",
@@ -115,7 +127,7 @@
    "source": "workable",
    "fit": 70,
    "track": "planning",
-   "age_days": 40,
+   "age_days": 43,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -132,7 +144,7 @@
    "source": "workable",
    "fit": 70,
    "track": "qc",
-   "age_days": 189,
+   "age_days": 192,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -152,7 +164,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "li-4496901679",
@@ -166,7 +180,7 @@
    "source": "linkedin",
    "fit": 60,
    "track": "planning",
-   "age_days": 4,
+   "age_days": 7,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -185,7 +199,7 @@
    "source": "workable",
    "fit": 60,
    "track": "qc",
-   "age_days": 56,
+   "age_days": 59,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -202,7 +216,7 @@
    "source": "workable",
    "fit": 60,
    "track": "qc",
-   "age_days": 95,
+   "age_days": 98,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -219,7 +233,7 @@
    "source": "successfactors",
    "fit": 50,
    "track": "planning",
-   "age_days": 18,
+   "age_days": 21,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -239,7 +253,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": true
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4RV94Y65",
@@ -256,7 +272,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L39599X8",
@@ -273,7 +291,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X963R85R",
@@ -290,7 +310,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V67XW866",
@@ -307,24 +329,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
-  },
-  {
-   "id": "gsk-452817",
-   "key": "gsk-452817",
-   "company": "GSK",
-   "title": "Analytical Technical Services Analyst",
-   "location": "Egypt - Cairo",
-   "region": "Egypt",
-   "posted": "Posted 5 Days Ago",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Egypt---Cairo/Analytical-Technical-Services-Analyst_452817",
-   "source": "workday",
-   "fit": 40,
-   "track": "qc",
-   "age_days": 5,
-   "loc": "cairo",
-   "tags": [],
-   "new": true
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "eva-pharma-7138F758AD",
@@ -338,7 +345,7 @@
    "source": "workable",
    "fit": 40,
    "track": "qc",
-   "age_days": 483,
+   "age_days": 486,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -358,7 +365,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L34VV358",
@@ -375,7 +384,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W367R4WW",
@@ -392,7 +403,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5WY8V5W3",
@@ -409,7 +422,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L699W97R",
@@ -426,7 +441,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4RRR7YW7",
@@ -443,7 +460,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L79WXXW3",
@@ -460,7 +479,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L3466368",
@@ -477,7 +498,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7XW8Y6V3",
@@ -494,7 +517,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "eva-pharma-DB1425CB5C",
@@ -508,7 +533,7 @@
    "source": "workable",
    "fit": 35,
    "track": "planning",
-   "age_days": 102,
+   "age_days": 105,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -525,7 +550,7 @@
    "source": "workable",
    "fit": 30,
    "track": "qc",
-   "age_days": 105,
+   "age_days": 108,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -542,7 +567,7 @@
    "source": "workable",
    "fit": 30,
    "track": "qc",
-   "age_days": 318,
+   "age_days": 321,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -559,7 +584,7 @@
    "source": "workable",
    "fit": 25,
    "track": "planning",
-   "age_days": 174,
+   "age_days": 177,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -576,7 +601,7 @@
    "source": "workable",
    "fit": 20,
    "track": "qc",
-   "age_days": 101,
+   "age_days": 104,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -593,7 +618,7 @@
    "source": "workable",
    "fit": 20,
    "track": "qc",
-   "age_days": 328,
+   "age_days": 331,
    "loc": "east",
    "tags": [
     "East"
@@ -612,7 +637,7 @@
    "source": "workable",
    "fit": 20,
    "track": "qc",
-   "age_days": 537,
+   "age_days": 540,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -629,11 +654,45 @@
    "source": "workable",
    "fit": 10,
    "track": "qc",
-   "age_days": 194,
+   "age_days": 197,
    "loc": "east",
    "tags": [
     "East"
    ],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733753922",
+   "key": "sf-julphar-733753922",
+   "company": "Julphar",
+   "title": "Line Manager",
+   "location": "Dubai, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "30 Dec 2026",
+   "url": "https://careers.julphar.net/job/Dubai-Line-Manager/733753922/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 0,
+   "loc": "gulf",
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "sf-julphar-733684922",
+   "key": "sf-julphar-733684922",
+   "company": "Julphar",
+   "title": "Technician",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "29 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Technician/733684922/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 1,
+   "loc": "gulf",
+   "tags": [],
    "new": false
   },
   {
@@ -648,7 +707,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 0,
+   "age_days": 3,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -665,10 +724,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 0,
+   "age_days": 3,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 0
   },
   {
    "id": "li-4480071036",
@@ -682,10 +743,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 1,
+   "age_days": 4,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 1
   },
   {
    "id": "sf-julphar-733053522",
@@ -699,7 +762,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 1,
+   "age_days": 4,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -716,10 +779,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 2,
+   "age_days": 5,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 2
   },
   {
    "id": "li-4464624934",
@@ -733,10 +798,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 2,
+   "age_days": 5,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 2
   },
   {
    "id": "sf-julphar-733679022",
@@ -750,7 +817,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 2,
+   "age_days": 5,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -767,7 +834,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 2,
+   "age_days": 5,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -784,10 +851,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 2,
+   "age_days": 5,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "sf-julphar-733747122",
@@ -801,10 +868,10 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 2,
+   "age_days": 5,
    "loc": "gulf",
    "tags": [],
-   "new": true
+   "new": false
   },
   {
    "id": "li-4506151885",
@@ -818,7 +885,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 3,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -837,10 +904,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 3,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 3
   },
   {
    "id": "li-4506304162",
@@ -854,10 +923,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 3,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 3
   },
   {
    "id": "sf-julphar-733126022",
@@ -871,41 +942,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 3,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4504215622",
-   "key": "li-4504215622",
-   "company": "Novo Nordisk",
-   "title": "Sr Manager Consumer Insights & Analytics",
-   "location": "Riyadh Region",
-   "region": "Gulf",
-   "posted": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4504215622",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 3,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-733671322",
-   "key": "sf-julphar-733671322",
-   "company": "Julphar",
-   "title": "Jr. Specialist - Quality Assurance",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "23 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Jr_-Specialist-Quality-Assurance/733671322/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 4,
+   "age_days": 6,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -922,7 +959,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 4,
+   "age_days": 7,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -939,7 +976,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 4,
+   "age_days": 7,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -956,7 +993,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 5,
+   "age_days": 8,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -973,7 +1010,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 5,
+   "age_days": 8,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -990,7 +1027,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 5,
+   "age_days": 8,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -1007,10 +1044,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 6
   },
   {
    "id": "li-4502719534",
@@ -1024,10 +1063,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 6
   },
   {
    "id": "li-4426228506",
@@ -1041,10 +1082,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 6
   },
   {
    "id": "sf-julphar-733734222",
@@ -1058,7 +1101,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1075,7 +1118,24 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733733922",
+   "key": "sf-julphar-733733922",
+   "company": "Julphar",
+   "title": "Machine Operator - Packaging",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "21 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Machine-Operator-Packaging/733733922/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1092,27 +1152,29 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
    "loc": "cairo",
    "tags": [],
    "new": false
   },
   {
-   "id": "sf-julphar-733733922",
-   "key": "sf-julphar-733733922",
-   "company": "Julphar",
-   "title": "Machine Operator - Packaging",
-   "location": "Ras Al khaima, United Arab Emirates",
+   "id": "li-4504215622",
+   "key": "li-4504215622",
+   "company": "Novo Nordisk",
+   "title": "Sr Manager Consumer Insights & Analytics",
+   "location": "Riyadh Region",
    "region": "Gulf",
-   "posted": "21 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Machine-Operator-Packaging/733733922/",
-   "source": "successfactors",
+   "posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4504215622",
+   "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 3
   },
   {
    "id": "li-4502893894",
@@ -1126,7 +1188,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 6,
+   "age_days": 9,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -1145,10 +1207,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 7,
+   "age_days": 10,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 7
   },
   {
    "id": "li-4502826335",
@@ -1162,27 +1226,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 7,
+   "age_days": 10,
    "loc": "gulf",
    "tags": [],
-   "new": false
-  },
-  {
-   "id": "gsk-453517-1",
-   "key": "gsk-453517-1",
-   "company": "GSK",
-   "title": "Country Medical Director",
-   "location": "Egypt - Cairo",
-   "region": "Egypt",
-   "posted": "Posted 9 Days Ago",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Egypt---Cairo/Country-Medical-Director_453517-1",
-   "source": "workday",
-   "fit": 0,
-   "track": null,
-   "age_days": 9,
-   "loc": "cairo",
-   "tags": [],
-   "new": true
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 7
   },
   {
    "id": "sf-julphar-732949422",
@@ -1196,7 +1245,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 9,
+   "age_days": 12,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1213,10 +1262,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 10,
+   "age_days": 13,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 10
   },
   {
    "id": "li-4491860752",
@@ -1230,7 +1281,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 10,
+   "age_days": 13,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -1249,58 +1300,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 10,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4502453384",
-   "key": "li-4502453384",
-   "company": "L'Oréal",
-   "title": "Graduate Trainee - Medical Relations",
-   "location": "Jiddah, Makkah, Saudi Arabia",
-   "region": "Gulf",
-   "posted": "2026-12-17",
-   "url": "https://www.linkedin.com/jobs/view/4502453384",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 10,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4500969954",
-   "key": "li-4500969954",
-   "company": "L'Oréal",
-   "title": "Graduate Trainee - Supply Chain",
-   "location": "Jiddah, Makkah, Saudi Arabia",
-   "region": "Gulf",
-   "posted": "2026-12-17",
-   "url": "https://www.linkedin.com/jobs/view/4500969954",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 10,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4502366635",
-   "key": "li-4502366635",
-   "company": "L'Oréal",
-   "title": "Graduate Trainee - Finance",
-   "location": "Jiddah, Makkah, Saudi Arabia",
-   "region": "Gulf",
-   "posted": "2026-12-17",
-   "url": "https://www.linkedin.com/jobs/view/4502366635",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 10,
+   "age_days": 13,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1317,7 +1317,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 11,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -1336,7 +1336,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 11,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -1355,24 +1355,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 11,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-733726422",
-   "key": "sf-julphar-733726422",
-   "company": "Julphar",
-   "title": "Medical Representative",
-   "location": "Abu Dhabi, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "16 Dec 2026",
-   "url": "https://careers.julphar.net/job/Abu-Dhabi-Medical-Representative/733726422/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 11,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1389,7 +1372,24 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 11,
+   "age_days": 14,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733726422",
+   "key": "sf-julphar-733726422",
+   "company": "Julphar",
+   "title": "Medical Representative",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "16 Dec 2026",
+   "url": "https://careers.julphar.net/job/Abu-Dhabi-Medical-Representative/733726422/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1406,10 +1406,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 11,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 11
   },
   {
    "id": "li-4501177025",
@@ -1423,10 +1425,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 11,
+   "age_days": 14,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 11
   },
   {
    "id": "sf-julphar-733720722",
@@ -1440,7 +1444,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 12,
+   "age_days": 15,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1457,27 +1461,67 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 13,
+   "age_days": 16,
    "loc": "gulf",
    "tags": [],
    "new": false
   },
   {
-   "id": "li-4500966973",
-   "key": "li-4500966973",
+   "id": "li-4502453384",
+   "key": "li-4502453384",
    "company": "L'Oréal",
-   "title": "Graduate Trainee - Luxury Division",
+   "title": "Graduate Trainee - Medical Relations",
    "location": "Jiddah, Makkah, Saudi Arabia",
    "region": "Gulf",
-   "posted": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4500966973",
+   "posted": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4502453384",
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 13,
+   "age_days": 16,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 10
+  },
+  {
+   "id": "li-4500969954",
+   "key": "li-4500969954",
+   "company": "L'Oréal",
+   "title": "Graduate Trainee - Supply Chain",
+   "location": "Jiddah, Makkah, Saudi Arabia",
+   "region": "Gulf",
+   "posted": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4500969954",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 16,
+   "loc": "gulf",
+   "tags": [],
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 10
+  },
+  {
+   "id": "li-4502366635",
+   "key": "li-4502366635",
+   "company": "L'Oréal",
+   "title": "Graduate Trainee - Finance",
+   "location": "Jiddah, Makkah, Saudi Arabia",
+   "region": "Gulf",
+   "posted": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4502366635",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 16,
+   "loc": "gulf",
+   "tags": [],
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 10
   },
   {
    "id": "li-4501993262",
@@ -1491,10 +1535,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 13,
+   "age_days": 16,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 13
   },
   {
    "id": "sf-julphar-732415622",
@@ -1508,7 +1554,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 14,
+   "age_days": 17,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1525,7 +1571,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 14,
+   "age_days": 17,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1542,10 +1588,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 14,
+   "age_days": 17,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 14
   },
   {
    "id": "li-4455770233",
@@ -1559,10 +1607,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 15,
+   "age_days": 18,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 15
   },
   {
    "id": "sf-julphar-733211822",
@@ -1576,7 +1626,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 15,
+   "age_days": 18,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1593,10 +1643,29 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 16,
+   "age_days": 19,
    "loc": "gulf",
    "tags": [],
    "new": false
+  },
+  {
+   "id": "li-4500966973",
+   "key": "li-4500966973",
+   "company": "L'Oréal",
+   "title": "Graduate Trainee - Luxury Division",
+   "location": "Jiddah, Makkah, Saudi Arabia",
+   "region": "Gulf",
+   "posted": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4500966973",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 19,
+   "loc": "gulf",
+   "tags": [],
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 13
   },
   {
    "id": "li-4492135826",
@@ -1610,10 +1679,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 17
   },
   {
    "id": "sf-julphar-733006722",
@@ -1627,7 +1698,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1644,7 +1715,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -1661,7 +1732,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1678,7 +1749,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 17,
+   "age_days": 20,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -1697,12 +1768,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 18,
+   "age_days": 21,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 15
+   "new": false
   },
   {
    "id": "li-4498302193",
@@ -1716,12 +1785,10 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 18,
+   "age_days": 21,
    "loc": "gulf",
    "tags": [],
-   "new": false,
-   "carried_from": "2026-12-24",
-   "age_at_check": 15
+   "new": false
   },
   {
    "id": "sf-julphar-732468422",
@@ -1735,7 +1802,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 18,
+   "age_days": 21,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -1752,7 +1819,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 18,
+   "age_days": 21,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1769,44 +1836,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 19,
+   "age_days": 22,
    "loc": "gulf",
    "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-733702422",
-   "key": "sf-julphar-733702422",
-   "company": "Julphar",
-   "title": "Sr. Pharmacist",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "8 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Sr_-Pharmacist/733702422/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 19,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-733702522",
-   "key": "sf-julphar-733702522",
-   "company": "Julphar",
-   "title": "Production - Technician",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "8 Dec 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician/733702522/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 19,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 19
   },
   {
    "id": "sf-julphar-733702322",
@@ -1820,7 +1855,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 19,
+   "age_days": 22,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1837,7 +1872,41 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 19,
+   "age_days": 22,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733702422",
+   "key": "sf-julphar-733702422",
+   "company": "Julphar",
+   "title": "Sr. Pharmacist",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "8 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Sr_-Pharmacist/733702422/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 22,
+   "loc": "gulf",
+   "tags": [],
+   "new": false
+  },
+  {
+   "id": "sf-julphar-733702522",
+   "key": "sf-julphar-733702522",
+   "company": "Julphar",
+   "title": "Production - Technician",
+   "location": "Ras Al khaima, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "8 Dec 2026",
+   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Production-Technician/733702522/",
+   "source": "successfactors",
+   "fit": 0,
+   "track": null,
+   "age_days": 22,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1854,7 +1923,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 20,
+   "age_days": 23,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -1871,7 +1940,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 20,
+   "age_days": 23,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -1888,7 +1957,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 20,
+   "age_days": 23,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -1905,7 +1974,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 20,
+   "age_days": 23,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1922,7 +1991,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 21,
+   "age_days": 24,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1939,7 +2008,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 22,
+   "age_days": 25,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -1956,7 +2025,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 23,
+   "age_days": 26,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -1975,7 +2044,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 24,
+   "age_days": 27,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -1992,41 +2061,7 @@
    "source": "successfactors",
    "fit": 0,
    "track": null,
-   "age_days": 25,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4496253178",
-   "key": "li-4496253178",
-   "company": "Jamjoom Pharma",
-   "title": "Senior Product Manager - Ophthalmology",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "2026-12-01",
-   "url": "https://www.linkedin.com/jobs/view/4496253178",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 26,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "sf-julphar-733684922",
-   "key": "sf-julphar-733684922",
-   "company": "Julphar",
-   "title": "Technician",
-   "location": "Ras Al khaima, United Arab Emirates",
-   "region": "Gulf",
-   "posted": "30 Nov 2026",
-   "url": "https://careers.julphar.net/job/Ras-Al-khaima-Technician/733684922/",
-   "source": "successfactors",
-   "fit": 0,
-   "track": null,
-   "age_days": 27,
+   "age_days": 28,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -2043,10 +2078,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 28,
+   "age_days": 31,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 28
   },
   {
    "id": "li-4494274855",
@@ -2060,12 +2097,31 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 28,
+   "age_days": 31,
    "loc": "gulf",
    "tags": [],
    "new": false,
    "carried_from": "2026-12-24",
    "age_at_check": 25
+  },
+  {
+   "id": "li-4496253178",
+   "key": "li-4496253178",
+   "company": "Jamjoom Pharma",
+   "title": "Senior Product Manager - Ophthalmology",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "Gulf",
+   "posted": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4496253178",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 32,
+   "loc": "gulf",
+   "tags": [],
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 26
   },
   {
    "id": "eva-pharma-C270FA1F05",
@@ -2079,7 +2135,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 31,
+   "age_days": 34,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -2096,10 +2152,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 31,
+   "age_days": 34,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 31
   },
   {
    "id": "li-4490136234",
@@ -2113,10 +2171,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 40,
+   "age_days": 43,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 40
   },
   {
    "id": "eva-pharma-E173468904",
@@ -2130,7 +2190,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 40,
+   "age_days": 43,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2147,10 +2207,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 41,
+   "age_days": 44,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 41
   },
   {
    "id": "li-4490126573",
@@ -2164,10 +2226,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 41,
+   "age_days": 44,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": 41
   },
   {
    "id": "eva-pharma-D518FEAA66",
@@ -2181,7 +2245,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 52,
+   "age_days": 55,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2198,7 +2262,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 54,
+   "age_days": 57,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2215,7 +2279,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 54,
+   "age_days": 57,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2232,7 +2296,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 59,
+   "age_days": 62,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2249,7 +2313,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 59,
+   "age_days": 62,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2266,7 +2330,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 68,
+   "age_days": 71,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2283,7 +2347,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 68,
+   "age_days": 71,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2300,7 +2364,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 74,
+   "age_days": 77,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2317,7 +2381,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 74,
+   "age_days": 77,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2334,7 +2398,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 74,
+   "age_days": 77,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2351,7 +2415,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 81,
+   "age_days": 84,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2368,7 +2432,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 82,
+   "age_days": 85,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2385,7 +2449,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 94,
+   "age_days": 97,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2402,7 +2466,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 103,
+   "age_days": 106,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2419,7 +2483,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 105,
+   "age_days": 108,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2436,7 +2500,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 109,
+   "age_days": 112,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2453,7 +2517,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 119,
+   "age_days": 122,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2470,7 +2534,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 125,
+   "age_days": 128,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2487,7 +2551,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 125,
+   "age_days": 128,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2504,10 +2568,12 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 125,
+   "age_days": 131,
    "loc": "gulf",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 125
   },
   {
    "id": "eva-pharma-E57D4AFE61",
@@ -2521,7 +2587,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 137,
+   "age_days": 140,
    "loc": "east",
    "tags": [
     "East"
@@ -2540,7 +2606,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 144,
+   "age_days": 147,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2557,7 +2623,7 @@
    "source": "linkedin",
    "fit": 0,
    "track": null,
-   "age_days": 149,
+   "age_days": 152,
    "loc": "gulf",
    "tags": [],
    "new": false,
@@ -2576,7 +2642,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 160,
+   "age_days": 163,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2593,7 +2659,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 160,
+   "age_days": 163,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2610,42 +2676,8 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 161,
+   "age_days": 164,
    "loc": "preferred",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4439906065",
-   "key": "li-4439906065",
-   "company": "Jamjoom Pharma",
-   "title": "Medical Representative - Jeddah",
-   "location": "Jiddah, Makkah, Saudi Arabia",
-   "region": "Gulf",
-   "posted": "2026-07-14",
-   "url": "https://www.linkedin.com/jobs/view/4439906065",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 166,
-   "loc": "gulf",
-   "tags": [],
-   "new": false
-  },
-  {
-   "id": "li-4439902334",
-   "key": "li-4439902334",
-   "company": "Jamjoom Pharma",
-   "title": "Medical Representative - Riyadh",
-   "location": "Riyadh, Riyadh, Saudi Arabia",
-   "region": "Gulf",
-   "posted": "2026-07-14",
-   "url": "https://www.linkedin.com/jobs/view/4439902334",
-   "source": "linkedin",
-   "fit": 0,
-   "track": null,
-   "age_days": 166,
-   "loc": "gulf",
    "tags": [],
    "new": false
   },
@@ -2661,7 +2693,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 167,
+   "age_days": 170,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2678,10 +2710,48 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 168,
+   "age_days": 171,
    "loc": "preferred",
    "tags": [],
    "new": false
+  },
+  {
+   "id": "li-4439906065",
+   "key": "li-4439906065",
+   "company": "Jamjoom Pharma",
+   "title": "Medical Representative - Jeddah",
+   "location": "Jiddah, Makkah, Saudi Arabia",
+   "region": "Gulf",
+   "posted": "2026-07-14",
+   "url": "https://www.linkedin.com/jobs/view/4439906065",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 172,
+   "loc": "gulf",
+   "tags": [],
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 166
+  },
+  {
+   "id": "li-4439902334",
+   "key": "li-4439902334",
+   "company": "Jamjoom Pharma",
+   "title": "Medical Representative - Riyadh",
+   "location": "Riyadh, Riyadh, Saudi Arabia",
+   "region": "Gulf",
+   "posted": "2026-07-14",
+   "url": "https://www.linkedin.com/jobs/view/4439902334",
+   "source": "linkedin",
+   "fit": 0,
+   "track": null,
+   "age_days": 172,
+   "loc": "gulf",
+   "tags": [],
+   "new": false,
+   "carried_from": "2026-12-24",
+   "age_at_check": 166
   },
   {
    "id": "eva-pharma-25D1F8F706",
@@ -2695,7 +2765,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 181,
+   "age_days": 184,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2712,7 +2782,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 189,
+   "age_days": 192,
    "loc": "east",
    "tags": [
     "East"
@@ -2731,7 +2801,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 195,
+   "age_days": 198,
    "loc": "east",
    "tags": [
     "East"
@@ -2750,7 +2820,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 196,
+   "age_days": 199,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2767,7 +2837,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 199,
+   "age_days": 202,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2784,7 +2854,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 206,
+   "age_days": 209,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2801,7 +2871,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 207,
+   "age_days": 210,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2818,7 +2888,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 207,
+   "age_days": 210,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -2835,7 +2905,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 209,
+   "age_days": 212,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2852,7 +2922,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 216,
+   "age_days": 219,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2869,7 +2939,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 220,
+   "age_days": 223,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2886,7 +2956,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 229,
+   "age_days": 232,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2903,7 +2973,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 244,
+   "age_days": 247,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2920,7 +2990,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 245,
+   "age_days": 248,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2937,7 +3007,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 248,
+   "age_days": 251,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2954,7 +3024,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 248,
+   "age_days": 251,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2971,7 +3041,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 248,
+   "age_days": 251,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -2988,7 +3058,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 248,
+   "age_days": 251,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3005,7 +3075,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 250,
+   "age_days": 253,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3022,7 +3092,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 263,
+   "age_days": 266,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3039,7 +3109,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 293,
+   "age_days": 296,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3056,7 +3126,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 307,
+   "age_days": 310,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3073,7 +3143,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 315,
+   "age_days": 318,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3090,7 +3160,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 315,
+   "age_days": 318,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3107,7 +3177,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 318,
+   "age_days": 321,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3124,7 +3194,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 319,
+   "age_days": 322,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3141,7 +3211,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 334,
+   "age_days": 337,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3158,7 +3228,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 351,
+   "age_days": 354,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3175,7 +3245,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 351,
+   "age_days": 354,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3192,7 +3262,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 369,
+   "age_days": 372,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3209,7 +3279,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 381,
+   "age_days": 384,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3226,7 +3296,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 383,
+   "age_days": 386,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3243,7 +3313,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 392,
+   "age_days": 395,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3260,7 +3330,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 409,
+   "age_days": 412,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3277,7 +3347,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 417,
+   "age_days": 420,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3294,7 +3364,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 425,
+   "age_days": 428,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3311,7 +3381,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 454,
+   "age_days": 457,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3328,7 +3398,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 466,
+   "age_days": 469,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3345,7 +3415,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 493,
+   "age_days": 496,
    "loc": "gulf",
    "tags": [],
    "new": false
@@ -3362,7 +3432,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 507,
+   "age_days": 510,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3379,7 +3449,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 526,
+   "age_days": 529,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3396,7 +3466,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 528,
+   "age_days": 531,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3413,7 +3483,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 532,
+   "age_days": 535,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3430,7 +3500,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 535,
+   "age_days": 538,
    "loc": "cairo",
    "tags": [],
    "new": false
@@ -3447,7 +3517,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 537,
+   "age_days": 540,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3464,7 +3534,7 @@
    "source": "workable",
    "fit": 0,
    "track": null,
-   "age_days": 537,
+   "age_days": 540,
    "loc": "preferred",
    "tags": [],
    "new": false
@@ -3484,7 +3554,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8XR6WRYV",
@@ -3501,7 +3573,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-Y67X74W9",
@@ -3518,7 +3592,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-Y6R9V475",
@@ -3535,7 +3611,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3W88W73W",
@@ -3552,7 +3630,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-638RX995",
@@ -3569,7 +3649,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V67Y7X98",
@@ -3586,7 +3668,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V646V7WR",
@@ -3603,7 +3687,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QW9YR4YW",
@@ -3620,7 +3706,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7XVY64XX",
@@ -3637,7 +3725,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L3XW7V5W",
@@ -3654,7 +3744,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V646R976",
@@ -3671,7 +3763,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R7X8655",
@@ -3688,7 +3782,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5W7V7R73",
@@ -3705,7 +3801,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QWVR84X9",
@@ -3722,7 +3820,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L574YWV5",
@@ -3739,7 +3839,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W34XY639",
@@ -3756,7 +3858,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L5XXX653",
@@ -3773,7 +3877,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X9XVY3R",
@@ -3790,7 +3896,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63R333VW",
@@ -3807,7 +3915,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-9376X7X6",
@@ -3824,7 +3934,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L47Y4975",
@@ -3841,7 +3953,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W38RVYYW",
@@ -3858,7 +3972,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W38YR9WW",
@@ -3875,7 +3991,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63WVW8WW",
@@ -3892,7 +4010,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R4Y973V",
@@ -3909,7 +4029,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY99VYY6",
@@ -3926,7 +4048,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L6Y963RW",
@@ -3943,7 +4067,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5W8398YR",
@@ -3960,7 +4086,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V667Y4WR",
@@ -3977,7 +4105,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V6773WY6",
@@ -3994,7 +4124,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RYV8996X",
@@ -4011,7 +4143,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY99VYV6",
@@ -4028,7 +4162,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4RXW665V",
@@ -4045,7 +4181,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L5X55573",
@@ -4062,7 +4200,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V68V63XR",
@@ -4079,7 +4219,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X59X465",
@@ -4096,7 +4238,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V646V74R",
@@ -4113,7 +4257,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5W83RRV3",
@@ -4130,7 +4276,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RYRYYYVR",
@@ -4147,7 +4295,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V6733688",
@@ -4164,7 +4314,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L47Y97WV",
@@ -4181,7 +4333,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X5R997V",
@@ -4198,7 +4352,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X57VV6X",
@@ -4215,7 +4371,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X5R9963",
@@ -4232,7 +4390,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V66XR966",
@@ -4249,7 +4409,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X9YR4R5Y",
@@ -4266,7 +4428,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-Y687R6Y9",
@@ -4283,7 +4447,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L7R3R7X3",
@@ -4300,7 +4466,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8XY74R73",
@@ -4317,7 +4485,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-638474VW",
@@ -4334,7 +4504,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3W77VX5W",
@@ -4351,7 +4523,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63W77Y5W",
@@ -4368,7 +4542,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X5R7XW3",
@@ -4385,7 +4561,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY9WRR3R",
@@ -4402,7 +4580,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QWWW68YW",
@@ -4419,7 +4599,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-LR55V9XX",
@@ -4436,7 +4618,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V646V78R",
@@ -4453,7 +4637,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L55R6593",
@@ -4470,7 +4656,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W3X3RX49",
@@ -4487,7 +4675,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R6YY47V",
@@ -4504,7 +4694,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-93XV53W4",
@@ -4521,7 +4713,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L43W9977",
@@ -4538,7 +4732,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QW7V48YW",
@@ -4555,7 +4751,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-934WRWXY",
@@ -4572,7 +4770,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V6Y54566",
@@ -4589,7 +4789,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-Y68499X9",
@@ -4606,7 +4808,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L79R8X7X",
@@ -4623,7 +4827,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X7W9VWV",
@@ -4640,7 +4846,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W3574W76",
@@ -4657,7 +4865,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4RV66347",
@@ -4674,7 +4884,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X987935Y",
@@ -4691,7 +4903,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X987WV9R",
@@ -4708,7 +4922,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QXRYVR8R",
@@ -4725,7 +4941,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63R5XXXW",
@@ -4742,7 +4960,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5WR6Y675",
@@ -4759,7 +4979,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X995XRV",
@@ -4776,7 +4998,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R834R45",
@@ -4793,7 +5017,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-LRW4949X",
@@ -4810,7 +5036,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L73VY6W5",
@@ -4827,7 +5055,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X4Y8743",
@@ -4844,7 +5074,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X7W5XR3",
@@ -4861,7 +5093,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QXRYR7Y3",
@@ -4878,7 +5112,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RYV6X84X",
@@ -4895,7 +5131,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3WR5YXYW",
@@ -4912,7 +5150,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X5YRV4V",
@@ -4929,7 +5169,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-6364VX9R",
@@ -4946,7 +5188,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X57W465",
@@ -4963,7 +5207,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L6YXWYXW",
@@ -4980,7 +5226,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-633339WW",
@@ -4997,7 +5245,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L6YXWYVW",
@@ -5014,7 +5264,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QXRWVV8Y",
@@ -5031,7 +5283,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QW7V57RW",
@@ -5048,7 +5302,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63365495",
@@ -5065,7 +5321,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X75W68X",
@@ -5082,7 +5340,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-LR8VW95R",
@@ -5099,7 +5359,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-93V98X8Y",
@@ -5116,7 +5378,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V67XRYY6",
@@ -5133,7 +5397,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7XV7R49X",
@@ -5150,7 +5416,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3WW5V8W8",
@@ -5167,7 +5435,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V68YRV9R",
@@ -5184,7 +5454,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-LR585666",
@@ -5201,7 +5473,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X569695",
@@ -5218,7 +5492,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X7X568X",
@@ -5235,7 +5511,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RYW6WX9R",
@@ -5252,7 +5530,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RYR8XXY6",
@@ -5269,7 +5549,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W398V649",
@@ -5286,7 +5568,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W398V6RW",
@@ -5303,7 +5587,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V678R3Y8",
@@ -5320,7 +5606,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8XR54393",
@@ -5337,7 +5625,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7XV949R3",
@@ -5354,7 +5644,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-Y679X38V",
@@ -5371,7 +5663,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L889YYRV",
@@ -5388,7 +5682,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7XY5VY63",
@@ -5405,7 +5701,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QY4WY5Y9",
@@ -5422,7 +5720,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-LR3V63VR",
@@ -5439,7 +5739,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X958959R",
@@ -5456,7 +5758,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L55X4483",
@@ -5473,7 +5777,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QW7VRR96",
@@ -5490,7 +5796,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4RXR7XV7",
@@ -5507,7 +5815,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RYV9Y7V6",
@@ -5524,7 +5834,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY6RW36R",
@@ -5541,7 +5853,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R69Y695",
@@ -5558,7 +5872,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X97V89V3",
@@ -5575,7 +5891,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X7WW6RX",
@@ -5592,7 +5910,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V63844X6",
@@ -5609,7 +5929,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-Y638VW85",
@@ -5626,7 +5948,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4RV9Y93V",
@@ -5643,7 +5967,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5W7W84X3",
@@ -5660,7 +5986,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63836555",
@@ -5677,7 +6005,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W388395W",
@@ -5694,7 +6024,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63W353V5",
@@ -5711,7 +6043,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L69YX63W",
@@ -5728,7 +6062,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QW7698R9",
@@ -5745,7 +6081,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QYW649X9",
@@ -5762,7 +6100,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-93VV335Y",
@@ -5779,7 +6119,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5W74333R",
@@ -5796,7 +6138,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R85V545",
@@ -5813,7 +6157,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8XRXWXVV",
@@ -5830,7 +6176,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QVRV8W36",
@@ -5847,7 +6195,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY78R8Y6",
@@ -5864,7 +6214,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QYWRYW85",
@@ -5881,7 +6233,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63V7R975",
@@ -5898,7 +6252,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L95X96R6",
@@ -5915,7 +6271,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R836537",
@@ -5932,7 +6290,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5WY995W3",
@@ -5949,7 +6309,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X9644RVY",
@@ -5966,7 +6328,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R4Y934V",
@@ -5983,7 +6347,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W3893YX6",
@@ -6000,7 +6366,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-9375746Y",
@@ -6017,7 +6385,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W389VR46",
@@ -6034,7 +6404,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QYWR9W4V",
@@ -6051,7 +6423,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QYY78X59",
@@ -6068,7 +6442,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4RVY4V37",
@@ -6085,7 +6461,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8XRX58VV",
@@ -6102,7 +6480,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W33RXVY6",
@@ -6119,7 +6499,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L3VXYYR8",
@@ -6136,7 +6518,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63V9X98W",
@@ -6153,7 +6537,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3WR5Y468",
@@ -6170,7 +6556,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7XWRVRY3",
@@ -6187,7 +6575,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QV79VYW8",
@@ -6204,7 +6594,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L95W76V4",
@@ -6221,7 +6613,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L3V384W8",
@@ -6238,7 +6632,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3W6X34X8",
@@ -6255,7 +6651,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X399W8V",
@@ -6272,7 +6670,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY9X5VR6",
@@ -6289,7 +6689,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X57X7R3",
@@ -6306,7 +6708,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5W83954R",
@@ -6323,7 +6727,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY6Y43XR",
@@ -6340,7 +6746,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L3XV36RV",
@@ -6357,7 +6765,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L797YVY3",
@@ -6374,7 +6784,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RYWYYW56",
@@ -6391,7 +6803,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L8RV5Y3R",
@@ -6408,7 +6822,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L55X693R",
@@ -6425,7 +6841,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3WW9VV5W",
@@ -6442,7 +6860,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-7X77RVX5",
@@ -6459,7 +6879,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RYW4X9Y6",
@@ -6476,7 +6898,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-Y683387V",
@@ -6493,7 +6917,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L34666XW",
@@ -6510,7 +6936,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-V66WR7RR",
@@ -6527,7 +6955,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W34VXWR6",
@@ -6544,7 +6974,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY98RRRX",
@@ -6561,7 +6993,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W39R9579",
@@ -6578,7 +7012,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X7WY483",
@@ -6595,7 +7031,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L64X6XV5",
@@ -6612,7 +7050,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QWWVW77W",
@@ -6629,7 +7069,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W33XXWVW",
@@ -6646,7 +7088,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L954YV34",
@@ -6663,7 +7107,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-RY97X97R",
@@ -6680,7 +7126,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QXX456YR",
@@ -6697,7 +7145,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L79VY4V3",
@@ -6714,7 +7164,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-9373495Y",
@@ -6731,7 +7183,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L3XVYY88",
@@ -6748,7 +7202,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-63W3VW95",
@@ -6765,7 +7221,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3W5W65V8",
@@ -6782,7 +7240,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L4383347",
@@ -6799,7 +7259,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W35XYR8W",
@@ -6816,7 +7278,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-6368VW3W",
@@ -6833,7 +7297,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-QVR3WR68",
@@ -6850,7 +7316,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-L96YY79Y",
@@ -6867,7 +7335,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-5W78R5W3",
@@ -6884,7 +7354,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-X995746Y",
@@ -6901,7 +7373,9 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8XRR3R5V",
@@ -6918,7 +7392,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-8X9X4VXR",
@@ -6935,7 +7411,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-4R77VR57",
@@ -6952,7 +7430,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-3W77RWX8",
@@ -6969,7 +7449,9 @@
    "age_days": null,
    "loc": "cairo",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   },
   {
    "id": "grifols-egypt-for-pl-W39957X6",
@@ -6986,28 +7468,27 @@
    "age_days": null,
    "loc": "preferred",
    "tags": [],
-   "new": false
+   "new": false,
+   "carried_from": "2026-12-27",
+   "age_at_check": null
   }
  ],
  "errors": [
-  "Hikma / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Jamjoom Pharma / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Hikma / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
+  "Jamjoom Pharma / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
   "Sudair Pharma / LinkedIn Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Kuwait Saudi Pharmaceutical Industries / LinkedIn Kuwait: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Oman Pharmaceutical Products / LinkedIn Oman: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Novo Nordisk / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "Amgen / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "L'Oréal / LinkedIn United Arab Emirates: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company)",
-  "GSK / Saudi Arabia: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
+  "Grifols Egypt (manatal): 429 Client Error: Too Many Requests for url: https://www.careers-page.com/api/v1.0/c/grifols-egypt-for-plasma-derivatives/jobs/",
+  "GSK / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
   "Novartis / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
   "Pfizer / Egypt: 429 Too Many Requests (gave up after a 90 s wait, skipped the rest of this company; Job Radar checks it in Chrome)",
+  "linkedin: 3 companies in a row answered 429, so these were skipped this run: Kuwait Saudi Pharmaceutical Industries, Oman Pharmaceutical Products, Novo Nordisk, Amgen, L'Oréal, Tabuk Pharmaceuticals, SPIMACO, Al-Jazeera Pharmaceutical Industries, Avalon Pharma, Lifera, Arabio, Nahdi Medical Company, NUPCO, Tamer Group, Globalpharma, Neopharma, Pharmax Pharmaceuticals, Gulf Inject, Life Pharma, Qatar Pharma, National Pharmaceutical Industries, Boehringer Ingelheim, Merck Group, Henkel, Beiersdorf, Colgate-Palmolive, Reckitt, Sterling Perfumes Industries, Arabian Oud, Ajmal Perfumes",
   "workday: 3 companies in a row answered 429, so these were skipped this run: Viatris, AstraZeneca, Sanofi, P&G, Unilever, MSD, Roche, Eli Lilly, Bristol Myers Squibb, Johnson & Johnson, Sandoz, Haleon, Abbott, Takeda, Bayer, Kenvue, Organon"
  ],
  "last_checked": {
   "Grifols Egypt": "2026-12-27",
   "SPIMACO": "2026-12-27",
-  "Eva Pharma": "2026-12-27",
-  "Julphar": "2026-12-27",
+  "Eva Pharma": "2026-12-30",
+  "Julphar": "2026-12-30",
   "Hikma": "2026-12-24",
   "Avalon Pharma": "2026-12-27",
   "Jamjoom Pharma": "2026-12-24",
@@ -7043,31 +7524,57 @@
  },
  "unread": [
   "Abbott",
+  "Ajmal Perfumes",
+  "Al-Jazeera Pharmaceutical Industries",
   "Amgen",
+  "Arabian Oud",
+  "Arabio",
   "AstraZeneca",
+  "Avalon Pharma",
   "Bayer",
+  "Beiersdorf",
+  "Boehringer Ingelheim",
   "Bristol Myers Squibb",
+  "Colgate-Palmolive",
   "Eli Lilly",
   "GSK",
+  "Globalpharma",
+  "Grifols Egypt",
+  "Gulf Inject",
   "Haleon",
+  "Henkel",
   "Hikma",
   "Jamjoom Pharma",
   "Johnson & Johnson",
   "Kenvue",
   "Kuwait Saudi Pharmaceutical Industries",
   "L'Oréal",
+  "Life Pharma",
+  "Lifera",
   "MSD",
+  "Merck Group",
+  "NUPCO",
+  "Nahdi Medical Company",
+  "National Pharmaceutical Industries",
+  "Neopharma",
   "Novartis",
   "Novo Nordisk",
   "Oman Pharmaceutical Products",
   "Organon",
   "P&G",
   "Pfizer",
+  "Pharmax Pharmaceuticals",
+  "Qatar Pharma",
+  "Reckitt",
   "Roche",
+  "SPIMACO",
   "Sandoz",
   "Sanofi",
+  "Sterling Perfumes Industries",
   "Sudair Pharma",
+  "Tabuk Pharmaceuticals",
   "Takeda",
+  "Tamer Group",
   "Unilever",
   "Viatris"
  ]
