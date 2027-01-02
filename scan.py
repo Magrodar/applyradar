@@ -368,7 +368,8 @@ def main():
     skip = [x.lower() for x in CFG.get("excluded_companies", [])]
     started, streak, blocked = time.time(), {}, {}
     previous, last_checked = load_previous()
-    companies = scan_order(CFG["companies"], last_checked)
+    skip_ats = set(CFG.get("skip_ats", []))  # read in Chrome by the Job Radar instead (GitHub's servers get 429)
+    companies = scan_order([c for c in CFG["companies"] if c.get("ats", "workday") not in skip_ats], last_checked)
     today, read_now = datetime.date.today(), set()
     for c in companies:
         if c["name"].lower() in skip:
